@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "$75 is a rounding error next to our Saudi ad spend, and nobody on my team can tell whether a HeyGen Arabic dub sounds native or embarrassing. One pilot against our best English ad gives me a clean read in Ads Manager within a week; if CPA doesn't move I'm out.",
+  "objection": "I can already push an ad through HeyGen or ElevenLabs for $30-100 a month, so the whole value is the native reviewer and the transcreated hooks, and I can't verify either myself. I also don't have a 'local team' to sign off, so that half of the guarantee is meaningless for me, and two free remixes don't refund my test spend if it loses.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 150,
+  "price_too_expensive": 300
+}

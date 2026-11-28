@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "need",
+  "reason": "Seventy-five bucks is a rounding error next to what I spend on Meta in a day, and I can read the result in Ads Manager within a week. Lip-sync is optional so my footage stays real, which takes away my biggest worry, so I'll run one pilot and if CPA holds up I'll do a second ad or the 5-pack before the month is out.",
+  "objection": "Arabic voiceover over obviously English-speaking faces could look cheap or off to Gulf viewers and drag down CTR and trust. And 'beats my English CPA in 7 days' on one ad is a noisy test, so I may never know if it really worked.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

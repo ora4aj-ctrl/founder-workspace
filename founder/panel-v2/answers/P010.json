@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My English creatives already hit target CPA in KSA and UAE, and when I need Arabic my Dubai studio handles it. $75 isn't the issue; the issue is spending a test slot and a week of budget on a new vendor to fix something that isn't broken.",
+  "objection": "I haven't seen proof that a dubbed Arabic version of an English ad beats the English original for a D2C brand like mine. Without that, it's one more vendor to brief, QA and manage for a maybe.",
+  "would_change_my_mind": "Real Ads Manager case studies from GCC D2C brands showing Arabic versions beating their English originals on CPA or ROAS at equal spend.",
+  "price_too_cheap": 20,
+  "price_cheap": 60,
+  "price_expensive": 250,
+  "price_too_expensive": 500
+}

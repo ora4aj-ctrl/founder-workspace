@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "At $75 with 48-hour delivery it's a rounding error next to what I spend on Meta in a day, and if Arabic actually beats my English CPA in Saudi I want to know before Ramadan creative goes into production. I'd run one pilot on my top ad, not commit to a pack.",
+  "objection": "My English ads already convert in the GCC, so I doubt an Arabic voiceover over the same footage moves CPA enough to justify $130 an ad at scale, and AI dialect voiceovers often sound off to Saudis, which can hurt more than help.",
+  "would_change_my_mind": "If the pilot loses to my English ad in the 7-day test, I'm not buying the pack; a case study showing a Saudi D2C brand's CPA drop with real numbers would get me to the 5-ad pack without waiting for my own test.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 180,
+  "price_too_expensive": 350
+}

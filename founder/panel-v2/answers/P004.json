@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "At $75 a pilot costs less than an hour of my native freelancer's time, and the rewrite-until-my-team-signs-off guarantee means the worst case is I lose $75. I'll run one ad for one client to see if it beats our HeyGen-plus-manual-fix workflow, but I'm not committing to a pack or a retainer until I've seen the CPA.",
+  "objection": "48 hours for native-reviewed, transcreated work at $75 sounds too good to be true. I expect either the reviewer is a rubber stamp or the turnaround slips once they get busy, and my Saudi client will spot a fake Gulf accent in two seconds.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 30,
+  "price_cheap": 75,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

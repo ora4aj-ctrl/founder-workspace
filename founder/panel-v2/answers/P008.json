@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "quality",
+  "reason": "$75 is less than one day of my ad budget, and if a real Gulf reviewer writes hooks that sound native it saves my team member hours of fixing HeyGen's Arabic. I'd try one pilot on my best skincare ad, but I won't commit to the $650 pack or the retainer until I see the numbers.",
+  "objection": "The real cost is the few hundred dollars of ad spend in the 7-day test, not the $75. If it loses, two more free versions just means spending more on ads to test those too, and nothing pays me back for that.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "$75 is a rounding error next to my monthly spend, and I need Arabic creatives for the Ramadan push anyway, so I'll run one pilot against my best English ad and let Ads Manager decide. If CPA doesn't move in a week, I won't order the pack.",
+  "objection": "The redo guarantee doesn't pay me back for the ad spend I burn testing a version that loses. Two free hook versions are just more creatives I have to pay to test, and if their dialect or hooks miss, the real cost is my media budget and the campaign window, not the $75.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 150,
+  "price_too_expensive": 300
+}

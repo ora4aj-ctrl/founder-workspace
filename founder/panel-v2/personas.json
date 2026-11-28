@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Idris",
+  "age": 33,
+  "segment": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+  "income": 95000,
+  "behaviour": "Speed-obsessed scaler",
+  "behaviour_how": "Launches new creatives every week for big sales moments (Ramadan, White Friday, National Day) and values turnaround above all.",
+  "objection": "My English ads already work in the GCC; why would Arabic be worth $500+?",
+  "habit": "most of your sales come from Saudi Arabia, with the UAE second"
+ },
+ {
+  "id": "P002",
+  "name": "Jordan",
+  "age": 36,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 135000,
+  "behaviour": "Has an agency or freelancer they trust",
+  "behaviour_how": "Works with a Dubai studio, a transcreation agency or Fiverr/UGC creators and does not like switching suppliers.",
+  "objection": "A redo guarantee doesn't pay me back for ad spend wasted on a bad version",
+  "habit": "you have used Fiverr or Upwork for voiceovers before"
+ },
+ {
+  "id": "P003",
+  "name": "June",
+  "age": 33,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 85000,
+  "behaviour": "Burned by bad Arabic before",
+  "behaviour_how": "Once shipped a machine-translated or wrong-dialect ad that got mocked in the comments; now distrusts anything AI.",
+  "objection": "Who are you? I have never heard of you and there are no case studies",
+  "habit": "you check Meta Ads Manager every morning before anything else"
+ },
+ {
+  "id": "P004",
+  "name": "Marcus",
+  "age": 44,
+  "segment": "Creative director or head of content at a D2C brand or a small performance agency serving several GCC e-commerce clients",
+  "income": 110000,
+  "behaviour": "Uses a self-serve AI tool already",
+  "behaviour_how": "Pays $29-150 a month for HeyGen, ElevenLabs or similar and gets a native team member to fix the Arabic by hand.",
+  "objection": "48 hours sounds too good to be true for native-approved work",
+  "habit": "your agency manages ad accounts for four or five GCC e-commerce clients"
+ },
+ {
+  "id": "P005",
+  "name": "Poppy",
+  "age": 37,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 113000,
+  "behaviour": "Runs English ads in GCC and it works well enough",
+  "behaviour_how": "Already gets acceptable results with English creative and subtitles, so Arabic feels like a nice-to-have.",
+  "objection": "48 hours sounds too good to be true for native-approved work",
+  "habit": "you check Meta Ads Manager every morning before anything else"
+ },
+ {
+  "id": "P006",
+  "name": "Sana",
+  "age": 43,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 56000,
+  "behaviour": "Data-driven tester",
+  "behaviour_how": "Will pay for almost anything once if it can be measured in Ads Manager within a week; kills it fast if CTR or ROAS does not move.",
+  "objection": "Lip-synced AI faces could look fake or creepy and hurt trust in my brand",
+  "habit": "you have one bilingual person on the team who already reviews Arabic copy when they have time"
+ },
+ {
+  "id": "P007",
+  "name": "Ada",
+  "age": 29,
+  "segment": "Creative director or head of content at a D2C brand or a small performance agency serving several GCC e-commerce clients",
+  "income": 140000,
+  "behaviour": "Cash-tight bootstrapper",
+  "behaviour_how": "Watches every dollar, prefers monthly tools over one-off service fees, needs payback within the month.",
+  "objection": "AI Arabic always sounds off to a Saudi or Emirati ear; how do I know this won't embarrass my brand?",
+  "habit": "you check Meta Ads Manager every morning before anything else"
+ },
+ {
+  "id": "P008",
+  "name": "Zoe",
+  "age": 35,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 79000,
+  "behaviour": "Uses a self-serve AI tool already",
+  "behaviour_how": "Pays $29-150 a month for HeyGen, ElevenLabs or similar and gets a native team member to fix the Arabic by hand.",
+  "objection": "A redo guarantee doesn't pay me back for ad spend wasted on a bad version",
+  "habit": "you sell skincare, fragrance or modest fashion"
+ },
+ {
+  "id": "P009",
+  "name": "Priya",
+  "age": 42,
+  "segment": "Creative director or head of content at a D2C brand or a small performance agency serving several GCC e-commerce clients",
+  "income": 154000,
+  "behaviour": "Runs English ads in GCC and it works well enough",
+  "behaviour_how": "Already gets acceptable results with English creative and subtitles, so Arabic feels like a nice-to-have.",
+  "objection": "A redo guarantee doesn't pay me back for ad spend wasted on a bad version",
+  "habit": "you have used Fiverr or Upwork for voiceovers before"
+ },
+ {
+  "id": "P010",
+  "name": "Bilal",
+  "age": 27,
+  "segment": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+  "income": 115000,
+  "behaviour": "Has an agency or freelancer they trust",
+  "behaviour_how": "Works with a Dubai studio, a transcreation agency or Fiverr/UGC creators and does not like switching suppliers.",
+  "objection": "My English ads already work in the GCC; why would Arabic be worth $500+?",
+  "habit": "you have used Fiverr or Upwork for voiceovers before"
+ },
+ {
+  "id": "P011",
+  "name": "Luis",
+  "age": 34,
+  "segment": "Founder or marketer at a non-GCC brand (Europe, US, Asia) expanding into Saudi/UAE through Amazon.sa, Noon or its own store, with no Arabic speaker on the team",
+  "income": 172000,
+  "behaviour": "Data-driven tester",
+  "behaviour_how": "Will pay for almost anything once if it can be measured in Ads Manager within a week; kills it fast if CTR or ROAS does not move.",
+  "objection": "I can do this myself with HeyGen or ElevenLabs for $30-100 a month",
+  "habit": "most of your sales come from Saudi Arabia, with the UAE second"
+ },
+ {
+  "id": "P012",
+  "name": "Mason",
+  "age": 37,
+  "segment": "Creative director or head of content at a D2C brand or a small performance agency serving several GCC e-commerce clients",
+  "income": 130000,
+  "behaviour": "Uses a self-serve AI tool already",
+  "behaviour_how": "Pays $29-150 a month for HeyGen, ElevenLabs or similar and gets a native team member to fix the Arabic by hand.",
+  "objection": "48 hours sounds too good to be true for native-approved work",
+  "habit": "you sell skincare, fragrance or modest fashion"
+ },
+ {
+  "id": "P013",
+  "name": "Amara",
+  "age": 34,
+  "segment": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+  "income": 64000,
+  "behaviour": "Runs English ads in GCC and it works well enough",
+  "behaviour_how": "Already gets acceptable results with English creative and subtitles, so Arabic feels like a nice-to-have.",
+  "objection": "AI Arabic always sounds off to a Saudi or Emirati ear; how do I know this won't embarrass my brand?",
+  "habit": "you are planning creatives for the next Ramadan or White Friday campaign"
+ },
+ {
+  "id": "P014",
+  "name": "Ana",
+  "age": 27,
+  "segment": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+  "income": 96000,
+  "behaviour": "Burned by bad Arabic before",
+  "behaviour_how": "Once shipped a machine-translated or wrong-dialect ad that got mocked in the comments; now distrusts anything AI.",
+  "objection": "Localizing an English ad isn't enough; GCC audiences want creators and faces from here, not a dubbed foreigner",
+  "habit": "you have used Fiverr or Upwork for voiceovers before"
+ },
+ {
+  "id": "P015",
+  "name": "Dana",
+  "age": 25,
+  "segment": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+  "income": 57000,
+  "behaviour": "Data-driven tester",
+  "behaviour_how": "Will pay for almost anything once if it can be measured in Ads Manager within a week; kills it fast if CTR or ROAS does not move.",
+  "objection": "A redo guarantee doesn't pay me back for ad spend wasted on a bad version",
+  "habit": "you are planning creatives for the next Ramadan or White Friday campaign"
+ },
+ {
+  "id": "P016",
+  "name": "Eli",
+  "age": 45,
+  "segment": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+  "income": 72000,
+  "behaviour": "Data-driven tester",
+  "behaviour_how": "Will pay for almost anything once if it can be measured in Ads Manager within a week; kills it fast if CTR or ROAS does not move.",
+  "objection": "Lip-synced AI faces could look fake or creepy and hurt trust in my brand",
+  "habit": "you check Meta Ads Manager every morning before anything else"
+ },
+ {
+  "id": "P017",
+  "name": "Owen",
+  "age": 28,
+  "segment": "Founder or marketer at a non-GCC brand (Europe, US, Asia) expanding into Saudi/UAE through Amazon.sa, Noon or its own store, with no Arabic speaker on the team",
+  "income": 62000,
+  "behaviour": "Data-driven tester",
+  "behaviour_how": "Will pay for almost anything once if it can be measured in Ads Manager within a week; kills it fast if CTR or ROAS does not move.",
+  "objection": "AI Arabic always sounds off to a Saudi or Emirati ear; how do I know this won't embarrass my brand?",
+  "habit": "you check Meta Ads Manager every morning before anything else"
+ },
+ {
+  "id": "P018",
+  "name": "Luca",
+  "age": 43,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 120000,
+  "behaviour": "Cash-tight bootstrapper",
+  "behaviour_how": "Watches every dollar, prefers monthly tools over one-off service fees, needs payback within the month.",
+  "objection": "A redo guarantee doesn't pay me back for ad spend wasted on a bad version",
+  "habit": "you sell supplements, gadgets or home goods"
+ },
+ {
+  "id": "P019",
+  "name": "Callum",
+  "age": 36,
+  "segment": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+  "income": 123000,
+  "behaviour": "Runs English ads in GCC and it works well enough",
+  "behaviour_how": "Already gets acceptable results with English creative and subtitles, so Arabic feels like a nice-to-have.",
+  "objection": "Who are you? I have never heard of you and there are no case studies",
+  "habit": "your agency manages ad accounts for four or five GCC e-commerce clients"
+ },
+ {
+  "id": "P020",
+  "name": "Aisha",
+  "age": 42,
+  "segment": "Founder or marketer at a non-GCC brand (Europe, US, Asia) expanding into Saudi/UAE through Amazon.sa, Noon or its own store, with no Arabic speaker on the team",
+  "income": 101000,
+  "behaviour": "Speed-obsessed scaler",
+  "behaviour_how": "Launches new creatives every week for big sales moments (Ramadan, White Friday, National Day) and values turnaround above all.",
+  "objection": "Who are you? I have never heard of you and there are no case studies",
+  "habit": "you sell supplements, gadgets or home goods"
+ }
+]
