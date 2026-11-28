@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I'd buy the 3-ad pack once, at the founding 20% off, for one client whose English winners are tiring. A CTR refund over 7 days at equal spend is exactly how I'd test it anyway, so I'm not risking much. If CTR doesn't beat what my team gets from HeyGen, I won't buy again.",
+  "objection": "I can already do this with HeyGen or ElevenLabs for under $100 a month. What I'd be paying for is the native dialect check and the script adaptation, and I don't know yet if that's worth $160 an ad over what my team can do. Also, CTR alone isn't ROAS. A refund on clicks doesn't cover me if the clicks don't convert.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

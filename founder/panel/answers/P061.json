@@ -1,0 +1,13 @@
+{
+  "id": "P061",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I need fresh Arabic creatives and $500 for 3 ads is pocket change next to our monthly spend, and the CTR-vs-English refund means I can measure it in Ads Manager in a week. I'd run the 3-pack once, probably with the founding discount, and only come back if CTR and ROAS hold.",
+  "objection": "AI Arabic voices usually sound off to a Saudi or Emirati ear, and one native checker might not catch what our customers will. Also the guarantee is only on CTR. An ad can get clicks and still tank ROAS, or get roasted in the comments for sounding fake, and a refund won't fix brand damage.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 230,
+  "price_too_expensive": 400
+}

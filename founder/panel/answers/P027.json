@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The refund only covers the $160 fee, but a bad Arabic version burns a week of test spend, which costs me far more than the fee. On top of that it's a one-off service fee from an unproven studio, and I can get an Arabic voiceover on Fiverr for a fraction of that.",
+  "objection": "A redo or refund guarantee doesn't pay me back for ad spend wasted on a bad version. And I have no proof yet that AI lip-sync in Gulf dialect won't look cheap to Saudi viewers.",
+  "would_change_my_mind": "A free sample: one of my own ads localized for free, or real CTR case studies from other D2C brands in KSA/UAE, ideally sold as a monthly plan I can cancel.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

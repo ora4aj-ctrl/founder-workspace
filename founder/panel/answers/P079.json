@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've been publicly roasted in the comments for a wrong-dialect AI ad once, and 'AI voice plus lip-sync' is exactly what got me there. I'd rather pay a Saudi voice actor and a freelance copywriter I already trust, or do it in-house with HeyGen and my own native reviewer, than hand my best ads to a studio I've never heard of.",
+  "objection": "Who is this 'native speaker' and how good are they? AI Arabic voices still sound off to Gulf ears, and the CTR refund gives me $160 back but not my brand's reputation if the comments turn into a joke again.",
+  "would_change_my_mind": "A free sample: let them localize one of my actual ads first, and let my own Saudi team and a small test audience hear it before I pay anything. Real before/after examples from known GCC skincare or fragrance brands would help too.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 320
+}

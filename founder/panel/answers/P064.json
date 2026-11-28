@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already get Arabic versions made for my GCC clients through freelance voice talent and editors. I'm not putting a client's spend behind AI voice and lip-sync in Khaleeji until I've seen it hold up. If a Saudi viewer clocks it as fake in the first second, the CTR refund covers your $160 but not the $2K of my client's budget that burned in the test.",
+  "objection": "The refund only gives back the production fee. The real cost of a bad version is the ad spend and the client's trust in my agency, and nothing here covers that. On top of that it's one-off pack pricing, when I'd rather have a monthly line I can rebill.",
+  "would_change_my_mind": "A free sample: one of my own English ads turned into a Gulf Arabic version before I pay anything, so I can show it to a client and judge the voice and lip-sync myself.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 280
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'm not putting AI Arabic voice and lip-sync on my brand right before Ramadan off a landing page. A refund for a weak CTR doesn't help me if the comments are full of people mocking the accent. One bad ad costs me more than $500 in reputation.",
+  "objection": "AI voices in Gulf dialect almost always sound slightly off to a Saudi ear. 'Checked by a native speaker' doesn't tell me who that person is or whether they'd flag a voice that's technically correct but sounds fake. The guarantee covers clicks, not embarrassment.",
+  "would_change_my_mind": "A free pilot of one of my own ads that my Saudi team and a few customers sign off on as natural, plus real Gulf brand examples I can watch in-feed with the comments visible.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 250,
+  "price_too_expensive": 450
+}

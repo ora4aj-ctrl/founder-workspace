@@ -1,0 +1,13 @@
+{
+  "id": "P066",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My English creatives with subtitles already hit acceptable CTRs in the GCC, so paying $160+ an ad for Arabic versions feels like a nice-to-have, not a priority this month. The refund guarantee is smart, but I'd still burn test budget and team time running a 7-day A/B for something I'm not convinced moves the needle.",
+  "objection": "I don't believe AI voice plus lip-sync will look native enough to beat an English ad that already works, and I can get an Arabic voiceover on Fiverr for a fraction of this price if I ever want to test it.",
+  "would_change_my_mind": "Real before/after numbers from a comparable D2C brand in Saudi or the UAE showing Arabic versions beating English on CTR and CPA, plus one free sample ad made from my own creative so I can judge the quality myself.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

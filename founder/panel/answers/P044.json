@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Arabic creative is a constant bottleneck across my GCC clients, and $500 for three ads is small enough that I'll run one pack as a 7-day test on a single client account. If CTR or ROAS doesn't move, I won't buy again.",
+  "objection": "The refund covers your fee, not the ad spend I burn testing a weak version, and CTR alone doesn't tell me about ROAS. AI voice and lip-sync in Khaleeji could also read as cheap to a Saudi audience and hurt the brand.",
+  "would_change_my_mind": "If the first pack loses to the English originals on CTR or ROAS, I won't come back. A guarantee that also covered part of the test spend, or ROAS case studies from other GCC D2C brands, would get me to commit to a bigger pack.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 250,
+  "price_too_expensive": 450
+}

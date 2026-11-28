@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The $500 isn't the real cost, the 7-day test at equal spend is. If the AI voice or lip-sync feels off to a Saudi skincare buyer I've burned a few thousand in media, and refunding $167 for that ad doesn't cover it.",
+  "objection": "A redo or refund guarantee only covers your fee, not my ad spend wasted on a bad version, and I've never heard of you or seen how your AI Arabic voice and lip-sync actually look on an ad like mine.",
+  "would_change_my_mind": "One free localized ad from my own best-performing creative so I can judge the dialect and lip-sync quality before I put spend behind it.",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

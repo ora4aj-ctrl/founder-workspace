@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I'd buy the 3-ad pack once, at the founding 20% off, and run it head to head against my English winners for a week. It's $400 of test money with a CTR refund, so I learn something either way. If ROAS doesn't move, I won't be back.",
+  "objection": "My English ads already convert in the Gulf, and your guarantee only covers CTR, not ROAS or cost per purchase. An AI voice with lip-sync on a skincare or fragrance ad can look cheap and hurt the brand even if people click.",
+  "would_change_my_mind": "If I could watch a few real before/after Gulf-dialect samples for beauty or fashion first, and the voice and lip-sync looked bad, I'd pass. If they looked premium, I'd go straight for the dual-dialect pack.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

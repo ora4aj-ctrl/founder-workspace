@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My clients' English ads with subtitles already perform acceptably in the GCC, so Arabic versions are a nice-to-have, not something I'd spend client budget on this month. I'd also have to stake my agency's reputation on a vendor I've never heard of.",
+  "objection": "48 hours for adapted scripts, AI voice, lip-sync and a native-speaker check sounds too good to be true. I worry the AI voice and lip-sync will feel off to Saudi viewers and make my clients look cheap, and a refund doesn't fix that.",
+  "would_change_my_mind": "Seeing a few real before-and-after Gulf Arabic ads with actual CTR results from a comparable brand, or a free sample ad on one of my clients' winning creatives.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 300
+}

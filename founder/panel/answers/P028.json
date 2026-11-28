@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've never heard of ClipForge and there's not a single case study or sample, so I'm not handing over my best ads and $500 to find out. I already get Arabic versions out of HeyGen for a fraction of that, with a teammate fixing the dialect.",
+  "objection": "No track record. The CTR refund sounds nice, but I'd still be burning a week of test spend on ads that might flop, and I don't know how fussy you'll be about what counts as 'equal spend'.",
+  "would_change_my_mind": "A free test ad, or a couple of before/after case studies from D2C brands selling into the Gulf showing the Arabic version beat the English CTR.",
+  "price_too_cheap": 30,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 180
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P069",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Our English ads with subtitles already hit acceptable numbers in Saudi and the UAE, so Arabic versions feel like a nice-to-have, not a fix. If I wanted to try it before Ramadan, I'd run a couple through HeyGen or ElevenLabs myself for under $100 a month before paying $160 an ad.",
+  "objection": "With nobody on my team who speaks Arabic, I can't judge the script or the dialect myself, so I'm trusting your native-speaker check blind. And I'm not convinced Arabic beats English CTR enough to be worth the extra cost and the time spent on campaign ops.",
+  "would_change_my_mind": "Real before/after numbers from a comparable non-GCC D2C brand showing Arabic clearly beat their English CTR and ROAS on Meta or TikTok, plus a single-ad trial so I could test one creative before White Friday without buying a pack.",
+  "price_too_cheap": 30,
+  "price_cheap": 70,
+  "price_expensive": 140,
+  "price_too_expensive": 220
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I need fresh Arabic creatives anyway, and $500 for three ads is a rounding error next to my monthly spend, especially with a CTR refund I can check in Ads Manager within a week. I'd run the 3-pack on my best English winners and let the numbers decide whether there's a second order.",
+  "objection": "AI Arabic voice and lip-sync usually sounds off to a Saudi or Emirati ear, and a native-speaker check doesn't tell me how good that speaker is. Also a CTR-only guarantee doesn't protect me if clicks hold up but ROAS tanks or the comments mock the dialect, and that's brand damage a refund can't fix.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 250,
+  "price_too_expensive": 450
+}

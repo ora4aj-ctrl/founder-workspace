@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I need fresh Arabic creatives for Ramadan and my own HeyGen attempts in Gulf dialect never sound native, so I'd buy the 3-ad pack once at the founding discount and judge it in Ads Manager within a week. The CTR-based refund means my downside is basically my time.",
+  "objection": "At $160+ per ad I'm paying 2-3x a month of HeyGen for each video, and CTR is the easy metric to win; if ROAS doesn't move I won't come back no matter what the refund says.",
+  "would_change_my_mind": "If the first 3 ads don't beat or match my English originals on CTR and ROAS, I kill it and go back to doing it in-house.",
+  "price_too_cheap": 25,
+  "price_cheap": 70,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

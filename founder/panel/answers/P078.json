@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "It's $500 for a 3-ad test, it's readable in Ads Manager inside a week, and there's a CTR refund if it loses, so I'd run one pack against my English winners and take the founding discount for sharing results. I doubt I'd buy a second pack that month before I've seen ROAS, not just CTR.",
+  "objection": "It's still my European or American face with an AI Gulf voice lip-synced on top. Saudi and Emirati scrollers can tell, and I expect it to read as a dubbed foreigner next to local creator content. Also, a CTR refund doesn't protect me if clicks go up and conversions don't.",
+  "would_change_my_mind": "If the first 7-day test shows CTR flat or down against the English original, or CTR up but ROAS no better, I stop and go hire local UGC creators instead.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

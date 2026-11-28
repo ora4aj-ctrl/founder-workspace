@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "My English ads with subtitles already do fine in Saudi and the UAE, and I've never heard of ClipForge. With no case studies and nobody on my team who can judge the Arabic, I'm not handing our best creative to an unknown studio this week.",
+  "objection": "I can't check the quality myself. If the AI voice or lip-sync sounds off to Saudi viewers it makes my brand look cheap, and a refund on one ad doesn't undo that. The CTR guarantee also costs me a week of test spend to find out.",
+  "would_change_my_mind": "Real before/after case studies from brands like mine selling on Amazon.sa or Noon, with CTR and ROAS numbers, or a free sample ad I could test first.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

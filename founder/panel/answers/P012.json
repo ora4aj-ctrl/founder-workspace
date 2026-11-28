@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My English ads with subtitles already hit acceptable numbers in Saudi and the UAE, so Arabic versions aren't a priority for this month's budget. If I want to test it, I can run a couple through HeyGen or ElevenLabs myself for under $100 and see if it moves anything.",
+  "objection": "Paying around $160 per ad for something I could roughly do myself with a $30-100 a month tool, just to fix a problem I'm not sure I have. The refund only covers CTR, not whether it actually sells more.",
+  "would_change_my_mind": "Hard numbers from a comparable D2C brand selling into Saudi showing Arabic versions clearly beat English plus subtitles on CPA or ROAS, not only CTR, or a free first ad so I can test it on my own account.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

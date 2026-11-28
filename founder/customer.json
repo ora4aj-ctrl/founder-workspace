@@ -1,0 +1,41 @@
+{
+  "business": "ClipForge AI (working title): a done-for-you Gulf/Levantine Arabic localization studio for short-form video ads",
+  "target": "People who decide on paid-social creative for D2C e-commerce brands selling into Saudi Arabia, the UAE, Kuwait and the wider MENA, who already have English ads that perform",
+  "where": "Online; the brands sell into the GCC (Saudi Arabia, UAE, Kuwait) and wider MENA",
+  "age": [25, 45],
+  "segments": [
+    {"name": "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)", "share": 0.35, "income": [40000, 140000]},
+    {"name": "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)", "share": 0.30, "income": [45000, 120000]},
+    {"name": "Creative director or head of content at a D2C brand or a small performance agency serving several GCC e-commerce clients", "share": 0.20, "income": [55000, 160000]},
+    {"name": "Founder or marketer at a non-GCC brand (Europe, US, Asia) expanding into Saudi/UAE through Amazon.sa, Noon or its own store, with no Arabic speaker on the team", "share": 0.15, "income": [60000, 180000]}
+  ],
+  "behaviours": [
+    {"name": "Data-driven tester", "share": 0.22, "how": "Will pay for almost anything once if it can be measured in Ads Manager within a week; kills it fast if CTR or ROAS does not move."},
+    {"name": "Runs English ads in GCC and it works well enough", "share": 0.18, "how": "Already gets acceptable results with English creative and subtitles, so Arabic feels like a nice-to-have."},
+    {"name": "Uses a self-serve AI tool already", "share": 0.15, "how": "Pays $29-150 a month for HeyGen, ElevenLabs or similar and gets a native team member to fix the Arabic by hand."},
+    {"name": "Has an agency or freelancer they trust", "share": 0.12, "how": "Works with a Dubai studio, a transcreation agency or Fiverr/UGC creators and does not like switching suppliers."},
+    {"name": "Burned by bad Arabic before", "share": 0.12, "how": "Once shipped a machine-translated or wrong-dialect ad that got mocked in the comments; now distrusts anything AI."},
+    {"name": "Speed-obsessed scaler", "share": 0.11, "how": "Launches new creatives every week for big sales moments (Ramadan, White Friday, National Day) and values turnaround above all."},
+    {"name": "Cash-tight bootstrapper", "share": 0.10, "how": "Watches every dollar, prefers monthly tools over one-off service fees, needs payback within the month."}
+  ],
+  "objections": [
+    "AI Arabic always sounds off to a Saudi or Emirati ear; how do I know this won't embarrass my brand?",
+    "I can do this myself with HeyGen or ElevenLabs for $30-100 a month",
+    "Who are you? I have never heard of you and there are no case studies",
+    "My English ads already work in the GCC; why would Arabic be worth $500+?",
+    "Localizing an English ad isn't enough; GCC audiences want creators and faces from here, not a dubbed foreigner",
+    "48 hours sounds too good to be true for native-approved work",
+    "A redo guarantee doesn't pay me back for ad spend wasted on a bad version",
+    "Lip-synced AI faces could look fake or creepy and hurt trust in my brand"
+  ],
+  "habits": [
+    "you check Meta Ads Manager every morning before anything else",
+    "you are planning creatives for the next Ramadan or White Friday campaign",
+    "most of your sales come from Saudi Arabia, with the UAE second",
+    "you have one bilingual person on the team who already reviews Arabic copy when they have time",
+    "you have used Fiverr or Upwork for voiceovers before",
+    "you sell skincare, fragrance or modest fashion",
+    "you sell supplements, gadgets or home goods",
+    "your agency manages ad accounts for four or five GCC e-commerce clients"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "My English ads with subtitles already do fine in the Gulf, so Arabic is a nice-to-have, and I'm not handing my best creative to a studio I've never heard of with zero case studies. The refund guarantee is nice but it doesn't give me back the week of test spend or the risk of a cringe AI voice in front of Saudi customers.",
+  "objection": "Who are you? No case studies, no client logos, and nobody on my team speaks Arabic, so I can't tell whether the script and AI voice sound native or embarrassing. I'd be trusting you blind.",
+  "would_change_my_mind": "Two or three real before/after case studies from brands like mine (supplements or gadgets on Amazon.sa or Noon) showing the Arabic version beat the English CTR, or a free single-ad pilot so I can test it myself.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 280
+}

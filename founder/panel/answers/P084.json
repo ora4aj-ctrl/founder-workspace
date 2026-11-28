@@ -1,0 +1,13 @@
+{
+  "id": "P084",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already run this on HeyGen for under $100 a month and my Arabic-speaking teammate cleans it up, so $160 per ad is paying a lot extra for something we mostly do already. Across four or five clients those per-ad fees add up fast and I can't easily pass them on.",
+  "objection": "At this price I'm paying for a native speaker's check and some lip-sync polish, and I already have a native speaker. I'm not sure the dialect adaptation is good enough to beat what we do in-house.",
+  "would_change_my_mind": "Agency pricing around $60-80 per ad at volume, or a free test ad for one client so I can compare its CTR against our own HeyGen version.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

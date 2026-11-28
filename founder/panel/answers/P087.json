@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've already been publicly roasted in the comments for a bad Arabic ad, and an AI voice with lip-sync is exactly the kind of thing Gulf audiences spot and mock. My English ads already work, so I'm not risking the brand on an AI studio I've never heard of.",
+  "objection": "The CTR refund gives me my money back, but it doesn't undo screenshots of a cringey AI dialect ad going around. Click-through isn't the risk; looking fake and getting mocked is.",
+  "would_change_my_mind": "A free sample of one of our own ads that my bilingual teammate and a couple of Saudi followers can't tell is AI, plus live ads from named GCC brands I can check myself.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

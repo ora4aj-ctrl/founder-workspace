@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I need Arabic creatives for Ramadan anyway, and a CTR refund I can check myself in Ads Manager in 7 days makes the 3-pack a cheap test, especially at 20% off. I'd buy once and judge it on the numbers.",
+  "objection": "I can already make these with HeyGen or ElevenLabs for $30-100 a month, so I'm paying ~$160 an ad mostly for the native-speaker check and script adaptation. And CTR isn't ROAS: an ad can get clicks and still not convert, and the guarantee doesn't cover that.",
+  "would_change_my_mind": "If the first 3 ads don't beat my English CTR or ROAS in the 7-day test, I won't buy a second pack and I'll go back to doing it in-house.",
+  "price_too_cheap": 30,
+  "price_cheap": 90,
+  "price_expensive": 200,
+  "price_too_expensive": 320
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The fee isn't really what I'd be risking. It's the $1-2K of ad spend I'd burn testing an AI-voiced Arabic version from a studio I've never heard of. The refund only covers your $160, not my wasted spend, and $500 upfront for one-off files doesn't fit how I budget.",
+  "objection": "A redo guarantee or a refund on the ad fee doesn't pay me back for a week of ad spend on a version that flops. And I can't judge Gulf dialect quality myself, so I'm trusting your checker blind.",
+  "would_change_my_mind": "Let me try one ad for under $100, or have the guarantee cover part of the test ad spend, and show me real CTR results from other skincare or fragrance brands selling into KSA/UAE.",
+  "price_too_cheap": 30,
+  "price_cheap": 75,
+  "price_expensive": 140,
+  "price_too_expensive": 220
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already get most of this from HeyGen and ElevenLabs for under $150 a month, and my bilingual teammate fixes the Arabic. I'm not paying around $160 an ad to a studio I've never heard of when I haven't seen whether their lip-synced faces look natural or creepy.",
+  "objection": "A fake-looking AI face speaking Arabic could make my brand look cheap and untrustworthy to Gulf shoppers. The CTR refund gives me back the money for the ad, but it doesn't undo the damage to the brand if people find it creepy.",
+  "would_change_my_mind": "A free sample: one of my own ads done in Gulf Arabic that my bilingual teammate and a couple of Saudi customers watch and say looks and sounds natural. Then I'd try the 3-pack at the founding discount.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

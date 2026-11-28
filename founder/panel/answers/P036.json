@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason": "I don't believe a native-checked dialect version with lip-sync comes back in 48 hours at this price. $500 up front for 3 ads is a big one-off hit when I can get a Gulf voiceover on Fiverr for a fraction of that and test it myself.",
+  "reason_code": "trust",
+  "objection": "48 hours sounds too good to be true for native-approved work. If the AI voice sounds off to Saudi viewers, I've burned ad spend and my brand looks cheap, and claiming the refund means running a 7-day test at equal spend that I pay for either way.",
+  "would_change_my_mind": "A free single-ad sample of one of my own ads, so I can play it for a Saudi friend and run a small test before paying for a pack.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 220
+}

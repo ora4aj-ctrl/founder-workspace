@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already have a transcreation agency that knows my brand and I don't switch suppliers on a cold pitch. AI voice and lip-sync in Saudi dialect in 48 hours sounds too good to be true, and if it comes out sounding robotic it hurts my brand with Gulf customers.",
+  "objection": "48 hours with an AI voice and a native check sounds too fast to be real native-approved work. I don't know who these native reviewers are, and the CTR refund doesn't give me back the ad spend or the brand damage if the ad feels off.",
+  "would_change_my_mind": "Real before/after samples in Gulf dialect from a brand like mine, with Ads Manager results, or a single free test ad I could run against my agency's version.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've been publicly roasted in the comments for bad Arabic once and I'm not putting an AI lip-synced face in front of a client's Saudi audience on the strength of a landing page. A CTR refund gives me back $160, it doesn't give me back the client's trust if the ad gets mocked.",
+  "objection": "AI voice plus lip-sync in Gulf dialect will look and sound slightly off, and GCC audiences notice instantly. 'Checked by a native speaker' could mean anyone, and the guarantee only covers clicks, not the brand damage from a creepy ad.",
+  "would_change_my_mind": "A free sample: one of my own clients' English ads done in Saudi dialect that I can show to my Saudi team and a couple of real customers before anything goes live.",
+  "price_too_cheap": 50,
+  "price_cheap": 120,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

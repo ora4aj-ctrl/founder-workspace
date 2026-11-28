@@ -1,0 +1,13 @@
+{
+  "id": "P088",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "It's a $500 test I can read in Ads Manager within a week, and the CTR refund means my downside is basically time. I'd take the 3-ad pack, ideally at the founding 20% off, run it against my English winners at equal spend and kill it fast if CTR and ROAS don't move.",
+  "objection": "My English ads already convert in the GCC, so I'm not convinced Arabic adds enough lift to justify the cost. The guarantee is on CTR, not ROAS, and an AI voice with lip-sync could feel off to Saudi viewers. My bilingual teammate can already sanity-check copy.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P100",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already have a Dubai transcreation agency that knows our brand voice, and I'm not risking a client's Saudi launch on an AI voice from a studio I've never heard of. The CTR refund is nice, but it doesn't refund the comments section if the dialect sounds fake.",
+  "objection": "AI Arabic voices and lip-sync still sound off to a Saudi or Emirati ear, and 'checked by a native speaker' doesn't tell me who that person is or whether they'd catch what my audience would mock.",
+  "would_change_my_mind": "A free sample: one of my own English ads done in Saudi dialect that I can play to my Gulf team and a few real customers before I pay anything.",
+  "price_too_cheap": 60,
+  "price_cheap": 120,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

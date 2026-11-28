@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I've never heard of you, but $400 for three ads with the founding discount is less than two days of my ad spend, and a CTR-based refund means I can judge it in Ads Manager in a week. I'd send my three best English winners before the White Friday push and kill it fast if they flop.",
+  "objection": "No case studies and no name I recognise. I worry the AI voice and lip-sync will look uncanny to Saudi viewers and burn spend. Also, CTR matching the English ad doesn't mean ROAS will, and the refund only covers your fee, not the media money I spent testing.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 220,
+  "price_too_expensive": 350
+}

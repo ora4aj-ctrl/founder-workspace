@@ -1,0 +1,13 @@
+{
+  "id": "P053",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I already do this in-house with HeyGen and ElevenLabs and a native guy who fixes the Arabic, for way less than $160 an ad. And honestly, my best GCC ads use local creators and faces, so a dubbed foreigner with lip-sync isn't what I'd pay a premium for.",
+  "objection": "Localizing an English ad isn't enough. Gulf audiences can tell a dubbed foreigner from a Saudi or Emirati creator, and the CTR refund only gives me my $160 back, not the ad spend I burned on the test.",
+  "would_change_my_mind": "An agency-level price around $60-80 per ad with white-label delivery, plus real case studies from GCC brands showing the AI-dubbed versions beat or matched local UGC.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 180
+}

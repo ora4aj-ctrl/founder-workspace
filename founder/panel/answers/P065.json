@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already pay about $50 a month for HeyGen and my bilingual guy fixes the Arabic, so $160 an ad is three months of my tool bill for one video. The refund guarantee is nice, but it doesn't beat what I already do for almost nothing.",
+  "objection": "I'm paying a premium for something my team and a $30-100 subscription already get me about 80% of the way to, and I can't tell if your native-speaker check is any better than my own guy's.",
+  "would_change_my_mind": "Seeing side-by-side Gulf Arabic ads from another D2C brand where yours clearly beat a HeyGen version on CTR, or a price closer to $60-80 an ad so it's cheaper than my team's time.",
+  "price_too_cheap": 15,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 160
+}

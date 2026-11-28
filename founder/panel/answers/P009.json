@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I'd buy the 3-ad pack once, with the founding discount, and test it before Ramadan. It's about $400, I can read the CTR in Ads Manager within a week, and the refund covers me if it flops. If ROAS doesn't move I won't buy again.",
+  "objection": "AI Arabic usually sounds off to a Saudi or Emirati ear, and lip-sync on a face my customers know could look uncanny. One native-speaker check doesn't prove it won't embarrass my brand. Also, the guarantee only covers CTR. CTR can go up while ROAS falls, and I'd lose the ad spend and the campaign slot either way.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already get Arabic versions out of HeyGen and ElevenLabs for under $150 a month, and my bilingual guy fixes the script when he has time. Paying $160 an ad, plus the ad spend to run a 7-day test, is a lot to fix a problem my English ads aren't really showing me.",
+  "objection": "My English ads already convert in the GCC. I don't see proof that Arabic lifts CTR enough to cover $500 up front, and the refund only gives back the fee, not the money I spend running the test.",
+  "would_change_my_mind": "Real before-and-after numbers from a D2C brand like mine selling into Saudi, or a single ad as a trial for under $100, so I can test it without committing to a pack.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

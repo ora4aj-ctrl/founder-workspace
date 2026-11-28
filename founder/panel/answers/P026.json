@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My English ads with subtitles already do okay in the Gulf, so Arabic versions are a nice-to-have, not a fix for anything that's broken. Putting $500 plus test spend into it this month isn't where my money goes first.",
+  "objection": "The refund only covers the $160 for the video. If the Arabic version tanks, I've still burned a week of ad spend on it, and that's the bigger cost. On top of that, an AI voice with lip-sync could easily look cheap and fake to Saudi viewers.",
+  "would_change_my_mind": "Real before/after numbers from a brand like mine selling supplements or gadgets in KSA/UAE showing Arabic beating English CTR and ROAS, plus a free first ad so I only risk the test spend.",
+  "price_too_cheap": 40,
+  "price_cheap": 80,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

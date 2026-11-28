@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The price is fine and the refund is clever, but a refund on click-through doesn't undo comments mocking a creepy lip-synced face on my brand's page during Ramadan. I've been burned once by bad Arabic and I'm not putting AI faces in front of Saudi customers on a promise from a studio I've never heard of.",
+  "objection": "AI lip-sync looks uncanny and the 'native speaker check' is just a claim; if the dialect or the mouth movements are off, my brand gets laughed at publicly and no refund fixes that.",
+  "would_change_my_mind": "Seeing real before-and-after sample ads in Saudi dialect from brands like mine, plus a free test ad I can show to Saudi customers or a trusted Gulf contact before anything goes live, and the option to skip lip-sync and use voice-over plus captions only.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 300,
+  "price_too_expensive": 550
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P090",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've already been mocked in the comments for a wrong-dialect ad, and this is still an AI voice with AI lip-sync, which is exactly what got us roasted. A click-through refund doesn't undo the brand damage if a Saudi audience laughs at it in public.",
+  "objection": "'Checked by a native speaker' could mean anyone. I don't know who they are or how good they are, and my own bilingual person would still have to review everything, so I'm not saving the time I'm paying for.",
+  "would_change_my_mind": "Real before-and-after samples in Gulf dialect that my bilingual teammate can't pick holes in, plus a free first ad so I can test it myself before I pay anything.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

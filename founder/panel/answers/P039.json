@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already get Arabic versions out of HeyGen and ElevenLabs for under $150 a month, and my guy fixes the dialect by hand. I'm not handing $500 and my best ads to a studio I've never heard of that has zero case studies.",
+  "objection": "Who are you? No case studies, no brands I recognise, no sample I can watch. The refund only covers that one ad and doesn't give me back a week of ad spend on a dud.",
+  "would_change_my_mind": "A free test ad made from one of my own winners, or real before/after CTR numbers from a D2C brand selling into the Gulf that I can check.",
+  "price_too_cheap": 25,
+  "price_cheap": 60,
+  "price_expensive": 120,
+  "price_too_expensive": 200
+}

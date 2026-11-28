@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I'll pay $500 once to test 3 ads if the CTR refund holds, because the native dialect check and lip-sync save my one bilingual guy hours. If the Arabic versions don't beat or match CTR in a week, I'm out and I go back to HeyGen.",
+  "objection": "I can get 80% of this with HeyGen or ElevenLabs for under $100 a month, so at $160 an ad I'm paying for the script adaptation and the native review, and I don't know yet if that actually moves CTR or ROAS. Also CTR is the wrong guarantee metric for me; I care about ROAS.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 200,
+  "price_too_expensive": 350
+}

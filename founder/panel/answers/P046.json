@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "$500 is a rounding error next to my monthly Meta and Snap spend, and 48-hour turnaround on Gulf Arabic versions of ads I know already work is exactly what I need to stock up before Ramadan. I'd buy the 3-pack once as a test, with the 20% founding discount, and nothing bigger until I see numbers.",
+  "objection": "Who are you? No case studies, no brands I recognise. My real risk isn't the $500, it's putting a cringey AI voice with bad lip-sync in front of Saudi customers under my brand, and a refund doesn't undo that.",
+  "would_change_my_mind": "If the test files come back sounding fake or off-dialect to my Saudi team, I won't buy again; if they come back clean and beat or match English CTR, I'd move to the 5-pack every month.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

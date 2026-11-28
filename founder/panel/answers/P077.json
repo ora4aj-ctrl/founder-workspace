@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I'd buy the 3-ad pack as a test ahead of Ramadan. At about $165 an ad with a CTR refund it costs less than one day of my editor's time, and if the 48 hours holds up it solves my biggest headache, which is getting Arabic versions out the same week the English ones win.",
+  "objection": "48 hours with native sign-off sounds too good to be true. I'm worried the AI voice and lip-sync will look cheap to a Saudi audience and hurt the brand, and a CTR refund doesn't get back a week of a sale I've already lost.",
+  "would_change_my_mind": "If the first batch comes in late or the voice sounds robotic to my Saudi team, I won't order again. Seeing real before/after samples in Gulf dialect before I pay would make me commit to bigger packs straight away.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 300,
+  "price_too_expensive": 500
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "$160 a pop for one localized ad is steep when HeyGen or ElevenLabs costs me $30-100 a month for unlimited tries, and I already have a bilingual teammate who checks the Arabic copy. A one-off pack doesn't fit how I buy. I want a monthly tool that pays for itself inside the month.",
+  "objection": "I'd be paying agency prices for something I can mostly do myself with cheap AI tools plus my own Arabic reviewer, and the refund only covers CTR, not whether the ad actually sells.",
+  "would_change_my_mind": "A low monthly plan, roughly $150-250 for a handful of ads, or a single test ad at $50-60 so I can check the dialect quality against what my team produces in HeyGen.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}

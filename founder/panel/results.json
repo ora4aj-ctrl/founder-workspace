@@ -1,0 +1,262 @@
+{
+ "business": "ClipForge AI (working title): a done-for-you Gulf/Levantine Arabic localization studio for short-form video ads",
+ "seed": 258082,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 28,
+ "passes": 72,
+ "buy_rate": 0.28,
+ "by_segment": [
+  [
+   "Creative director or head of content at a D2C brand or a small performance agency serving several GCC e-commerce clients",
+   20,
+   0.45
+  ],
+  [
+   "Performance marketer or growth lead at a mid-size D2C brand (roughly $2M-$20M a year in sales, $10K-$100K a month in paid social, needs a steady flow of fresh creatives)",
+   30,
+   0.3
+  ],
+  [
+   "Founder or co-founder of a small D2C brand (roughly $300K-$2M a year in sales, a few thousand dollars a month on Meta/TikTok ads, often run by the founder personally)",
+   35,
+   0.2
+  ],
+  [
+   "Founder or marketer at a non-GCC brand (Europe, US, Asia) expanding into Saudi/UAE through Amazon.sa, Noon or its own store, with no Arabic speaker on the team",
+   15,
+   0.2
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Data-driven tester",
+   22,
+   1.0
+  ],
+  [
+   "Speed-obsessed scaler",
+   11,
+   0.5454545454545454
+  ],
+  [
+   "Runs English ads in GCC and it works well enough",
+   18,
+   0.0
+  ],
+  [
+   "Cash-tight bootstrapper",
+   10,
+   0.0
+  ],
+  [
+   "Has an agency or freelancer they trust",
+   12,
+   0.0
+  ],
+  [
+   "Uses a self-serve AI tool already",
+   15,
+   0.0
+  ],
+  [
+   "Burned by bad Arabic before",
+   12,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$105,000 and up",
+   34,
+   0.3235294117647059
+  ],
+  [
+   "under $79,000",
+   33,
+   0.30303030303030304
+  ],
+  [
+   "$79,000 to $105,000",
+   33,
+   0.21212121212121213
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   40,
+   [
+    "I've never heard of ClipForge and there's not a single case study or sample ad to look at, so $500 upfront to a nobody is a no for me this month. The refund sounds nice, but I'd still be spending test budget and a week of my time to prove it, and getting the refund depends on them honouring it.",
+    "I already have a Dubai studio that gets the Saudi tone right, and I'm not handing my brand's voice to an AI voice I've never heard just because it's cheaper. The refund covers the ad spend risk on paper, but it doesn't cover the screenshots of a cringey Khaleeji voiceover going around."
+   ],
+   [
+    "P004",
+    "P006"
+   ]
+  ],
+  [
+   "need",
+   16,
+   [
+    "My English ads with subtitles already do fine in the Gulf, so Arabic versions are a nice-to-have, not a problem I'm losing money on. I'd rather put $500-800 into more ad spend or new creative that I know works.",
+    "My English ads with subtitles already hit acceptable numbers in Saudi and the UAE, so Arabic versions aren't a priority for this month's budget. If I want to test it, I can run a couple through HeyGen or ElevenLabs myself for under $100 and see if it moves anything."
+   ],
+   [
+    "P002",
+    "P012"
+   ]
+  ],
+  [
+   "habit",
+   7,
+   [
+    "I already run English winners through HeyGen and ElevenLabs and have a native colleague clean up the Arabic, so my cost per ad is a fraction of $160. The CTR guarantee is a nice touch, but it doesn't solve a problem I don't already have handled.",
+    "I already have a Dubai studio that knows our brand and gets approved Gulf versions through without drama, and I'm not going to risk a launch week on an unknown AI shop to save a few hundred bucks. The refund guarantee is nice, but a refund doesn't give me back a week of wasted spend or a bad ad in front of Saudi customers."
+   ],
+   [
+    "P010",
+    "P021"
+   ]
+  ],
+  [
+   "price",
+   7,
+   [
+    "I already get Arabic versions out of HeyGen and ElevenLabs for under $150 a month, and my bilingual guy fixes the script when he has time. Paying $160 an ad, plus the ad spend to run a 7-day test, is a lot to fix a problem my English ads aren't really showing me.",
+    "I already run HeyGen and ElevenLabs for under $100 a month and can get an Arabic cut out the same afternoon. Paying around $160 an ad and waiting 48 hours is hard to justify when I ship new creatives every week, and White Friday just went by anyway."
+   ],
+   [
+    "P014",
+    "P043"
+   ]
+  ],
+  [
+   "quality",
+   2,
+   [
+    "An AI-dubbed, lip-synced Western face still reads as a foreigner to a Riyadh or Dubai scroller, and that's exactly what kills thumb-stop in the Gulf. I'd rather put $500 toward one local UGC creator than three dubbed versions of ads made for another market.",
+    "My Saudi buyers scroll past a foreign face with a dubbed Gulf voice, however good the lip-sync is. They respond to local creators. I already get decent Arabic out of HeyGen and ElevenLabs for under $150 a month with a native teammate fixing it, so paying about $160 per ad to polish a format I don't believe in doesn't make sense."
+   ],
+   [
+    "P070",
+    "P094"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   21,
+   [
+    "I'd buy the 3-ad pack once, at the founding 20% off, for one client whose English winners are tiring. A CTR refund over 7 days at equal spend is exactly how I'd test it anyway, so I'm not risking much. If CTR doesn't beat what my team gets from HeyGen, I won't buy again.",
+    "We have English winners and no real Arabic versions, and $400 with the founding discount for 3 ads is a test I can read in Ads Manager inside a week. I'd buy the 3-pack once, run it against the English originals, and kill it fast if CTR doesn't hold."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "convenience",
+   5,
+   [
+    "I'll pay $500 once to test 3 ads if the CTR refund holds, because the native dialect check and lip-sync save my one bilingual guy hours. If the Arabic versions don't beat or match CTR in a week, I'm out and I go back to HeyGen.",
+    "$500 is a rounding error next to my monthly Meta and Snap spend, and 48-hour turnaround on Gulf Arabic versions of ads I know already work is exactly what I need to stock up before Ramadan. I'd buy the 3-pack once as a test, with the 20% founding discount, and nothing bigger until I see numbers."
+   ],
+   [
+    "P022",
+    "P046"
+   ]
+  ],
+  [
+   "timing",
+   2,
+   [
+    "Ramadan prep starts now, and I'd put the discounted 3-ad pack on one client's winning creatives as a test. At $400 with a CTR refund it costs less than one wasted day of spend, and 48 hours is fast enough for my cadence. I won't roll it out to my other clients until I see the numbers.",
+    "Ramadan is my biggest creative push and I need Arabic variants fast. My one bilingual person can't produce them, only review them. With 48-hour turnaround and a CTR refund, a 3-ad test at the founding discount is cheap enough to settle whether Arabic actually beats my English ads."
+   ],
+   [
+    "P020",
+    "P063"
+   ]
+  ]
+ ],
+ "flip": [
+  "Seeing real before-and-after Arabic versions from another skincare or fragrance brand with their actual CTR numbers, or a single free test ad so I can run it myself before paying for a pack.",
+  "A free or $50 single-ad pilot using one of my own winning ads, plus a couple of real before/after CTR results from other MENA beauty or fashion brands.",
+  "A free sample: one of my own English ads done in Saudi dialect that my Riyadh-based colleague listens to and can't tell is AI. Then I'd try the 3-ad founding pack alongside my studio.",
+  "Two or three real before/after case studies from brands like mine (supplements or gadgets on Amazon.sa or Noon) showing the Arabic version beat the English CTR, or a free single-ad pilot so I can test it myself.",
+  "Proof from comparable D2C brands that their adapted scripts beat our DIY Arabic versions on CTR or ROAS, not just the English original, or my native team member leaving so I lose the in-house fix.",
+  "Hard numbers from a comparable D2C brand selling into Saudi showing Arabic versions clearly beat English plus subtitles on CPA or ROAS, not only CTR, or a free first ad so I can test it on my own account.",
+  "A free pilot of one of my own ads that my Saudi team and a few customers sign off on as natural, plus real Gulf brand examples I can watch in-feed with the comments visible.",
+  "Real before-and-after numbers from a D2C brand like mine selling into Saudi, or a single ad as a trial for under $100, so I can test it without committing to a pack.",
+  "Before/after samples in Saudi dialect for brands in my categories, plus one free test ad on a client's actual creative that I can run myself before I pay for a pack.",
+  "A case study from a skincare or fragrance brand in KSA showing Arabic versions beating English on CPA, not just CTR, or a free single-ad trial so I can test it myself before paying.",
+  "Seeing real before/after samples in Saudi dialect with the actual comment sections from live campaigns, plus a free first ad I can test on a small audience before paying for a pack.",
+  "Seeing real before-and-after Gulf Arabic ads from a D2C brand I recognise, with their CTR numbers, or a free first ad so I can test it next to my current studio's version without paying.",
+  "A free sample: one of my own clients' English ads done in Saudi dialect that I can show to my Saudi team and a couple of real customers before anything goes live.",
+  "Real before/after case studies from brands like mine selling on Amazon.sa or Noon, with CTR and ROAS numbers, or a free sample ad I could test first.",
+  "Let me try one ad for under $100, or have the guarantee cover part of the test ad spend, and show me real CTR results from other skincare or fragrance brands selling into KSA/UAE.",
+  "Real before/after numbers from a brand like mine selling supplements or gadgets in KSA/UAE showing Arabic beating English CTR and ROAS, plus a free first ad so I only risk the test spend.",
+  "A free sample: one of my own ads localized for free, or real CTR case studies from other D2C brands in KSA/UAE, ideally sold as a monthly plan I can cancel.",
+  "A free test ad, or a couple of before/after case studies from D2C brands selling into the Gulf showing the Arabic version beat the English CTR.",
+  "A free test on one of my own ads that my current agency and a few Saudi customers can't tell is AI, plus real before/after results from a D2C brand like mine.",
+  "A free sample: one of my own English ads turned into Gulf Arabic before I pay, so I can show it to Saudi customers and compare it with what I get from HeyGen.",
+  "Seeing finished Gulf Arabic samples of real ads, with the AI voice and lip-sync, that my bilingual reviewer can't tell apart from our agency's work, plus a couple of GCC brands I recognise vouching for the CTR results.",
+  "Seeing real before-and-after samples in Saudi dialect from brands like mine, or being able to order a voice-and-captions version with no lip-sync, so I can try one pack without putting my face on the line.",
+  "Seeing real before/after samples in Saudi dialect that native Gulf colleagues can't tell are AI, ideally with case results from a brand like mine, plus the option of a real Gulf voice actor instead of an AI voice.",
+  "Seeing real before-and-after sample ads in Saudi dialect from brands like mine, plus a free test ad I can show to Saudi customers or a trusted Gulf contact before anything goes live, and the option to skip lip-sync and use voice-over plus captions only.",
+  "A free single-ad sample of one of my own ads, so I can play it for a Saudi friend and run a small test before paying for a pack.",
+  "A free sample: one of my own ads done in Gulf Arabic that I can show to two or three Saudi and Emirati people I trust before anything goes live. Real before/after examples from skincare or fragrance brands would help too.",
+  "A free test ad made from one of my own winners, or real before/after CTR numbers from a D2C brand selling into the Gulf that I can check.",
+  "A free or $50 trial on one of my own ads, plus a couple of real before/after examples from Gulf D2C brands with their numbers.",
+  "Real case studies from D2C brands like mine showing Arabic versions clearly beating English CTR in KSA, plus a free sample ad on one of my own creatives so my teammate can judge the dialect quality.",
+  "A free sample of one of my own ads converted to Gulf Arabic that I can show my team and a few customers before paying.",
+  "A 24-hour or same-day turnaround with a free first ad so I can compare it head to head against my own HeyGen version before Ramadan.",
+  "One free localized ad from my own best-performing creative so I can judge the dialect and lip-sync quality before I put spend behind it.",
+  "Seeing a real before-and-after from a D2C brand like mine where the Arabic version clearly beat the English CTR, or a free sample of one of my own ads to judge the quality myself.",
+  "Real before-and-after CTR and ROAS numbers from skincare or fragrance brands selling into KSA/UAE, or a single free sample ad I can test myself first.",
+  "Real before-and-after results from a skincare or fragrance brand like mine in the GCC showing Arabic clearly beat English on CTR and cost per purchase, not just matched it.",
+  "Seeing a few real before-and-after Gulf Arabic ads with actual CTR results from a comparable brand, or a free sample ad on one of my clients' winning creatives.",
+  "Hearing real finished samples in Saudi dialect for beauty or fragrance brands, and having my own Saudi contact or agency say they sound native, ideally with a free first ad to compare against what my studio delivers.",
+  "An agency-level price around $60-80 per ad with white-label delivery, plus real case studies from GCC brands showing the AI-dubbed versions beat or matched local UGC.",
+  "Seeing before-and-after Arabic ads from another Gulf D2C brand with their real Ads Manager numbers, or a single test ad cheap enough that I can compare it to my own HeyGen version.",
+  "Seeing real case data from another D2C brand selling into the GCC where native Arabic versions clearly beat English-plus-subtitles on CTR and CPA, plus a free first ad so the test only costs me media spend.",
+  "Let me see 2-3 finished Saudi-dialect ads before paying, ideally one of my own ads done as a free sample, and have my Riyadh-based team or creators sign off on the voice before it runs. A human voice-actor option would help too.",
+  "Seeing real before/after Arabic ads from skincare or fragrance brands I know, with their CTR results, plus being able to have my own Saudi reviewer check one sample ad for free before I pay anything.",
+  "Seeing real before/after examples in my category where the Arabic version beat the English one on CTR and ROAS, plus a cheaper single-ad trial so I can test it without committing $500 upfront.",
+  "Seeing a side-by-side of one of my own ads done by them against what my team makes with HeyGen, with real CTR numbers from a GCC brand like mine, would make me try a 3-pack, especially with the refund guarantee covering the downside.",
+  "A free sample: one of my own English ads turned into a Gulf Arabic version before I pay anything, so I can show it to a client and judge the voice and lip-sync myself.",
+  "Seeing side-by-side Gulf Arabic ads from another D2C brand where yours clearly beat a HeyGen version on CTR, or a price closer to $60-80 an ad so it's cheaper than my team's time.",
+  "Real before/after numbers from a comparable D2C brand in Saudi or the UAE showing Arabic versions beating English on CTR and CPA, plus one free sample ad made from my own creative so I can judge the quality myself.",
+  "Hard case-study data from a comparable D2C brand showing Arabic versions beat English CTR and ROAS in Saudi by a clear margin, or a free first ad so I can test on one client without risking spend.",
+  "Hearing real finished samples in Gulf dialect, ideally shown to a few Saudi friends who can't tell it's AI, plus a case study from a D2C brand like mine with actual CTR numbers versus their English ad.",
+  "Real before/after numbers from a comparable non-GCC D2C brand showing Arabic clearly beat their English CTR and ROAS on Meta or TikTok, plus a single-ad trial so I could test one creative before White Friday without buying a pack.",
+  "Seeing real before/after Meta results from a GCC D2C brand showing dubbed versions beating or matching local-creator ads on CTR and CPA, sold as a monthly plan I can cancel, not a one-off pack.",
+  "Seeing real before-and-after Arabic versions of ads like mine, with lip-sync I honestly can't tell is AI, plus one free test ad so I can show a client before I pay.",
+  "Do one of my own winning ads in Saudi dialect for free or close to it, so I can test it myself, or show me real before/after numbers from a Gulf D2C brand I can check.",
+  "A case study from a comparable D2C brand showing Arabic versions clearly beating English CTR and ROAS in Saudi, or one free pilot ad so I can run the test with no upfront cost.",
+  "A free sample: one of my own ads done in Saudi dialect that I can show my Saudi friends and customers before I pay, plus real before/after examples from other skincare or fragrance brands.",
+  "A free sample: let them localize one of my actual ads first, and let my own Saudi team and a small test audience hear it before I pay anything. Real before/after examples from known GCC skincare or fragrance brands would help too.",
+  "Real case studies from Gulf D2C brands like mine showing the Arabic ad beat the English one, or a free sample ad made from one of my own winners so I can test it myself before paying.",
+  "A low monthly plan, roughly $150-250 for a handful of ads, or a single test ad at $50-60 so I can check the dialect quality against what my team produces in HeyGen.",
+  "Agency pricing around $60-80 per ad at volume, or a free test ad for one client so I can compare its CTR against our own HeyGen version.",
+  "A free pilot ad on one of my real winners that my native team member signs off on without edits, and that matches or beats the English CTR. Then I'd think about a pack.",
+  "A free sample: one of my own ads done in Gulf Arabic that my bilingual teammate and a couple of Saudi customers watch and say looks and sounds natural. Then I'd try the 3-pack at the founding discount.",
+  "A free sample of one of our own ads that my bilingual teammate and a couple of Saudi followers can't tell is AI, plus live ads from named GCC brands I can check myself.",
+  "A free or near-free sample: one of my own top ads done in Saudi dialect that I can show to my Saudi colleagues and run against the English version myself before paying for a pack.",
+  "Real before-and-after samples in Gulf dialect that my bilingual teammate can't pick holes in, plus a free first ad so I can test it myself before I pay anything.",
+  "Seeing before-and-after samples in Saudi dialect that my own agency or a Saudi colleague rates as natural, or a free first ad so I can run it next to my studio's version.",
+  "A free or near-free pilot on one of my own winning ads, with real Saudi case studies and named brands I can call, so my team can judge the Saudi dialect quality before I pay.",
+  "Seeing a case study from a Saudi D2C brand where a localized ad matched or beat native-creator UGC on CTR and CPA, or an option that swaps in a Gulf AI avatar or creator instead of keeping the original face.",
+  "Real before/after samples in Gulf dialect from a brand like mine, with Ads Manager results, or a single free test ad I could run against my agency's version.",
+  "A free test on one of my ads, or a few before/after examples with real CTR results from other GCC D2C brands, delivered inside the 48 hours.",
+  "Seeing two or three real before-and-after Gulf Arabic ads from skincare or fragrance brands with their CTR numbers, or a free sample of one of my own ads.",
+  "Same-day turnaround, under 24 hours, and pricing closer to $50-60 per ad for a monthly volume of 15-20 ads, so it beats doing it myself on both speed and cost.",
+  "A free sample: one of my own English ads done in Saudi dialect that I can play to my Gulf team and a few real customers before I pay anything."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

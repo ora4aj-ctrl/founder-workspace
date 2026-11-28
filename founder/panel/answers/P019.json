@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already got roasted in the comments once for a bad Arabic ad, and an AI voice lip-synced onto a non-Gulf face is exactly what Saudi viewers spot and mock. A CTR refund doesn't give me back my brand's reputation.",
+  "objection": "It's still a dubbed foreigner with an AI voice. My Saudi audience wants creators and faces from here, and the native-speaker check only fixes the words, not the fact that it looks fake.",
+  "would_change_my_mind": "Seeing real before/after samples in Saudi dialect with the actual comment sections from live campaigns, plus a free first ad I can test on a small audience before paying for a pack.",
+  "price_too_cheap": 40,
+  "price_cheap": 90,
+  "price_expensive": 180,
+  "price_too_expensive": 280
+}

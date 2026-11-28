@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I've never heard of you and there's zero proof, but $400 for three ads with a CTR-based refund is a cheap test I can read in Ads Manager within a week before Ramadan. I'll buy the smallest pack once; if CTR or ROAS doesn't hold up against the English originals, you're dead to me.",
+  "objection": "No case studies and no names I recognise, and AI voice plus lip-sync in Khaleeji tends to look and sound off to Saudi audiences. Also, CTR alone isn't my metric: an ad can get clicks and still tank ROAS, and the refund doesn't cover the media spend I burn testing it.",
+  "would_change_my_mind": "Seeing two or three real before/after GCC ads with Ads Manager screenshots, or a free sample of one of my own ads, would make me order the bigger dual-dialect pack instead of just the small test.",
+  "price_too_cheap": 40,
+  "price_cheap": 100,
+  "price_expensive": 250,
+  "price_too_expensive": 400
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P051",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "I'd buy the 3-ad pack once with the founding discount, about $400, because it's a cheap test I can read in Ads Manager in a week, and the CTR refund means my downside is close to nothing. If the Arabic versions don't beat my HeyGen-plus-my-bilingual-guy setup on CTR or ROAS, I won't buy again.",
+  "objection": "I can already do most of this myself with HeyGen or ElevenLabs for under $100 a month, and my team member checks the Arabic. So I'm really paying for the dialect adaptation and the lip-sync quality, and I'm not convinced those are worth $160 an ad over DIY. Also, CTR alone isn't what I care about. An ad can win on clicks and still lose on ROAS.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 30,
+  "price_cheap": 80,
+  "price_expensive": 180,
+  "price_too_expensive": 300
+}

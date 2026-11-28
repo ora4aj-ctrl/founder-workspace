@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already run English winners through HeyGen and ElevenLabs and have a native colleague clean up the Arabic, so my cost per ad is a fraction of $160. The CTR guarantee is a nice touch, but it doesn't solve a problem I don't already have handled.",
+  "objection": "I can do this myself with HeyGen or ElevenLabs for $30-100 a month, and my in-house native speaker already fixes the dialect. Paying $160 an ad for the same AI tools plus a review feels like paying a markup for something my team does in an afternoon.",
+  "would_change_my_mind": "Proof from comparable D2C brands that their adapted scripts beat our DIY Arabic versions on CTR or ROAS, not just the English original, or my native team member leaving so I lose the in-house fix.",
+  "price_too_cheap": 15,
+  "price_cheap": 40,
+  "price_expensive": 90,
+  "price_too_expensive": 150
+}
