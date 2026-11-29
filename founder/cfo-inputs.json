@@ -1,13 +1,38 @@
 {
-  "_note": "Inputs for cfo_funnel.py. Every value is sourced or marked ESTIMATE in cfo-sources.md.",
+  "_note": "Inputs for cfo_funnel.py. Prices set in pricing.md. Every value is sourced or marked ESTIMATE in cfo-sources.md.",
   "founder_hourly_value": 30,
-  "hours": {"pilot_ad": 2.0, "pack_ad": 1.5, "rewrite_round": 0.5, "remix": 1.2},
-  "cash_per_ad": {"llm_api": 0.25, "voice_credits": 0.85, "native_reviewer": 15.0},
+  "hours": {
+    "pilot_ad": 2.0,
+    "pack_ad": 1.5,
+    "rewrite_round": 0.5,
+    "remix": 1.2,
+    "second_dialect": 0.75
+  },
+  "cash_per_ad": {
+    "llm_api": 0.25,
+    "voice_credits": 0.85,
+    "native_reviewer": 15.0
+  },
   "cash_per_rewrite_reviewer": 5.0,
-  "card_fee_pct": 0.049, "card_fee_fixed": 0.27,
+  "card_fee_pct": 0.049,
+  "card_fee_fixed": 0.27,
   "rewrite_rounds_avg": 1.0,
-  "prices": {"pilot": 75, "pack": 650, "pack_credit": 75, "pack_ads": 5, "retainer": 990, "retainer_ads": 8, "retainer_remixes": 2},
-  "fixed_monthly": {"ElevenLabs Creator": 22, "CapCut Pro": 19.99, "Website + domain + email": 25},
+  "prices": {
+    "pilot": 95,
+    "pack": 850,
+    "pack_credit": 95,
+    "pack_ads": 5,
+    "retainer": 1290,
+    "retainer_assets": 8,
+    "dual_retainer": 2290,
+    "dual_assets": 8
+  },
+  "fixed_monthly": {
+    "ElevenLabs Creator": 22,
+    "CapCut Pro": 19.99,
+    "Website + domain + email": 25
+  },
   "productive_hours_per_month": 140,
-  "retainer_life_months": 3
+  "retainer_life_months": 3,
+  "guarantee": "lost pilot: pilot fee credited + 1 bonus asset inside the 5-ad pack; no free remixes"
 }

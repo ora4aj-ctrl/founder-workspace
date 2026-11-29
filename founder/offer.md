@@ -158,3 +158,23 @@ The 20-buyer deal with this seed gives a different set of cards from the 100-buy
 1. `/founder-cfo`: measure `c`, `r`, `m`, and model conversion from pilot to pack. That decides whether $75 works.
 2. Pitch v3, small edits: the sign-off clause covers buyers with no Arabic speaker; say which ad types suit the pilot.
 3. Run 5–10 real pilots, ideally with agencies and data-driven testers, to collect the case studies that the remaining skeptics are waiting for.
+
+---
+
+## 8. Revision after `/founder-pricing` (2026-11-29)
+
+The ladder and guarantee changed. The current pitch is [pitch.md](pitch.md) (v3); v2 is kept as [pitch-v2.md](pitch-v2.md). Full reasoning is in [pricing.md](pricing.md).
+
+| | v2 (above) | **v3 (current)** |
+|---|---|---|
+| Pilot | $75 | **$95**: still a loss leader after founder time (-6%), but +$69 cash |
+| Guarantee if the pilot loses | 2 free hook/angle remixes | **$95 credited + 1 free replacement concept inside the 5-ad pack**. No free remixes, so a lost pilot costs nothing unless the buyer buys |
+| Sign-off | "your local team" | **a native speaker you nominate, or our second independent reviewer** (fixes the v2 objection raised by 6 of 20 buyers) |
+| Ad types | not stated | **product, B-roll and voiceover-led**; talking heads take the $60 lip-sync add-on |
+| 5-ad pack | $650, $75 credited | **$850, $95 credited** (41% won / 31% lost / ~36% blended margin) |
+| Retainer | $990 for 8 ads + 2 remixes (15%) | **$1,290 for 8 assets, remixes counted** (45%) |
+| Top tier | n/a | **Dual-Market $2,290 for 8 ads × 2 dialects** (46%) |
+| Add-ons | lip-sync, voice actor | **second dialect $110 · lip-sync $60 · rush 24 h +$60 (2 slots a week) · voice actor at cost + 30%** |
+| Opening offer | founding 20% off | **first 10 retainer clients until 31 Jan 2027: +1 asset a month for 3 months, in exchange for a case study** (no discount) |
+
+v3 has not been re-tested on the panel. The price answers came from the v1 and v2 pitches, and the next real test is the one in pricing.md §5.

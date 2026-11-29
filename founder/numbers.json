@@ -1,27 +1,76 @@
 {
-  "business": "ClipForge AI: Native Arabic Ad retainer (steady state; pilots and packs are modelled in cfo_funnel.py)",
-  "unit": "retainer client-month (8 localized ads + 2 remixes)",
-  "price": 990,
+  "business": "ClipForge AI: Native Arabic Ad retainer (steady state; pilot and pack in cfo_funnel.py)",
+  "unit": "retainer client-month (8 localized assets)",
+  "price": 1290,
   "variable": [
-    {"label": "Card fees (4.9% + $0.27, Stripe UAE + intl card, see cfo-sources)", "cost": 48.78},
-    {"label": "Native reviewer, 10 assets x $15 (ESTIMATE)", "cost": 150},
-    {"label": "Reviewer on rewrite rounds, 10 x $5 (ESTIMATE)", "cost": 50},
-    {"label": "AI voice credits, 10 x $0.85", "cost": 8.5},
-    {"label": "LLM API for transcreation, 10 x $0.25", "cost": 2.5},
-    {"label": "Founder production time 19.4 h x $30 (ESTIMATE)", "cost": 582}
+    {
+      "label": "Card fees (4.9% + $0.27, Stripe UAE + intl card, see cfo-sources)",
+      "cost": 63.48
+    },
+    {
+      "label": "Native reviewer, 8 assets x $15 (ESTIMATE)",
+      "cost": 120
+    },
+    {
+      "label": "Reviewer on rewrite rounds, 8 x $5 (ESTIMATE)",
+      "cost": 40
+    },
+    {
+      "label": "AI voice credits, 8 x $0.85",
+      "cost": 6.8
+    },
+    {
+      "label": "LLM API for transcreation, 8 x $0.25",
+      "cost": 2.0
+    },
+    {
+      "label": "Founder production time 16 h x $30 (ESTIMATE)",
+      "cost": 480
+    }
   ],
   "fixed_monthly": [
-    {"label": "ElevenLabs Creator", "cost": 22},
-    {"label": "CapCut Pro", "cost": 19.99},
-    {"label": "Website, domain, email (ESTIMATE)", "cost": 25}
+    {
+      "label": "ElevenLabs Creator",
+      "cost": 22
+    },
+    {
+      "label": "CapCut Pro",
+      "cost": 19.99
+    },
+    {
+      "label": "Website, domain, email (ESTIMATE)",
+      "cost": 25
+    }
   ],
   "startup": [
-    {"label": "5 free case-study pilots, cash cost only (5 x $21.10)", "cost": 105.5},
-    {"label": "4 demo ads (2 Gulf, 2 Levantine), cash cost only", "cost": 84.4},
-    {"label": "Business licence / permit (UNKNOWN - set by founder)", "cost": 0}
+    {
+      "label": "5 free case-study pilots, cash cost only (5 x $21.10)",
+      "cost": 105.5
+    },
+    {
+      "label": "4 demo ads (2 Gulf, 2 Levantine), cash cost only",
+      "cost": 84.4
+    },
+    {
+      "label": "Business licence / permit (UNKNOWN - set by founder)",
+      "cost": 0
+    }
   ],
   "days_per_month": 1,
-  "capacity_per_day": 7,
-  "plan_per_day": 7,
-  "ramp_per_day": [0, 1, 1, 2, 3, 4, 5, 6, 7, 7, 7, 7]
+  "capacity_per_day": 8,
+  "plan_per_day": 8,
+  "ramp_per_day": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8,
+    8
+  ]
 }

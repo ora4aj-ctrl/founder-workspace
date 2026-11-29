@@ -1,0 +1,6 @@
+ClipForge AI turns your best-performing English short-form video ad into a native Gulf (Saudi/Emirati) or Levantine Arabic version for Meta, TikTok and Snapchat.
+Start with the Native Arabic Ad Pilot: $75 for one ad, delivered in 48 hours, ready to upload and test against your English original in Ads Manager.
+You get a transcreated script with rewritten hooks and calls to action (not a literal translation), a dialect voiceover checked by a named native reviewer from that country, and right-to-left animated Arabic captions. Your original footage stays as it is; AI lip-sync is an optional add-on, only if you ask for it.
+Guarantee: we rewrite the Arabic as many times as needed until your own local team signs off, before you spend a dirham on it. If it then doesn't beat your English ad's CPA or ROAS in a 7-day test at equal spend, we make 2 new hook/angle versions of it free.
+If it works: a 5-ad scaling pack is $650 with your $75 pilot credited, or a monthly testing retainer of 8 localized ads plus 2 remixes for $990. 48-hour delivery on all of them.
+We take a limited number of pilots each week because a person reviews every ad. (When you give price answers, give them per localized ad.)
