@@ -1,5 +1,5 @@
 {
-  "business": "ClipForge AI: Native Arabic Ad retainer (steady state; pilot and pack in cfo_funnel.py)",
+  "business": "Native Cut: Native Arabic Ad retainer (steady state; pilot and pack in cfo_funnel.py)",
   "unit": "retainer client-month (8 localized assets)",
   "price": 1290,
   "variable": [
@@ -38,8 +38,8 @@
       "cost": 19.99
     },
     {
-      "label": "Website, domain, email (ESTIMATE)",
-      "cost": 25
+      "label": "Domain (nativecut.studio/.co) on free static hosting + free email forwarding (ESTIMATE, ~$60/yr)",
+      "cost": 5
     }
   ],
   "startup": [
@@ -52,7 +52,7 @@
       "cost": 84.4
     },
     {
-      "label": "Business licence / permit (UNKNOWN - set by founder)",
+      "label": "Business licence: none for now (operating from Lebanon; register with a Lebanese accountant's advice; UAE/US entity after 10 paid pilots)",
       "cost": 0
     },
     {

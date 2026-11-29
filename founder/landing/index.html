@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native Cut — Your winning ad, in their dialect</title>
+<meta name="description" content="Native Cut rebuilds your best English video ad in Najdi, Hijazi, Emirati or Levantine Arabic. A native speaker signs off every line. Back in 48 hours. $95 pilot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet">
+<!--
+  BEFORE PUBLISHING (see founder/launch.md "Pre-publish checklist"):
+  1. Replace every PILOT_CHECKOUT_URL / PACK_CHECKOUT_URL with your real payment links.
+  2. Replace [Reviewer ...] placeholders with real, consenting reviewers — or delete that card.
+  3. Replace the demo placeholders with your own demo ads (own or licensed footage only).
+  4. Have a native reviewer approve every Arabic line on this page.
+  No testimonials, client logos, results or "as seen on" until they are real and approved in writing.
+-->
+<style>
+:root{
+  --ink:#10202E; --sand:#F5EFE4; --signal:#C2410C; --signal-light:#F97316; --mute:#5B6670; --white:#FFFFFF;
+  --line:rgba(16,32,46,.12); --card:#FFFFFF;
+  --latin:"IBM Plex Sans",system-ui,sans-serif;
+  --arabic:"IBM Plex Sans Arabic","Noto Kufi Arabic",sans-serif;
+  --kufi:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--latin);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--signal);font-weight:600}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+.ar{font-family:var(--arabic);direction:rtl;unicode-bidi:isolate;font-size:1.12em;line-height:1.7}
+.kufi{font-family:var(--kufi)}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
+.logo b{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.logo b i{font-style:normal;color:var(--signal);padding:0 2px}
+.logo .ar{font-size:14px;color:var(--mute)}
+.btn{display:inline-block;background:var(--signal);color:var(--white);text-decoration:none;font-weight:600;padding:14px 22px;border-radius:10px;border:0}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section.hero{border-top:0;padding-top:28px}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.06;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;letter-spacing:-.01em;margin:0 0 18px}
+h3{font-size:19px;margin:0 0 6px}
+.sub{font-size:clamp(18px,2vw,21px);color:var(--ink);max-width:36ch;margin:0 0 22px}
+.tag-ar{font-family:var(--kufi);font-size:22px;color:var(--signal);direction:rtl;margin:0 0 18px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.meta{color:var(--mute);font-size:15px;margin-top:12px}
+/* side-by-side mockup */
+.mock{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.phone{background:var(--ink);border-radius:26px;padding:10px;aspect-ratio:9/16;position:relative;display:flex;flex-direction:column}
+.phone .screen{flex:1;border-radius:18px;background:linear-gradient(160deg,#2a3b4b,#10202E 70%);position:relative;overflow:hidden}
+.phone .label{position:absolute;top:10px;left:10px;font-size:12px;font-weight:600;color:var(--sand);background:rgba(0,0,0,.35);padding:3px 8px;border-radius:999px}
+.phone.ar-side .label{left:auto;right:10px}
+.phone.ar-side{box-shadow:0 0 0 3px var(--signal)}
+.cap{position:absolute;left:10px;right:10px;bottom:22%;background:rgba(16,32,46,.85);color:var(--white);border:2px solid var(--signal);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.35;font-weight:600}
+.cap.ar{font-size:16px;text-align:right}
+.bt{font-size:12.5px;color:var(--mute);margin-top:8px;line-height:1.4}
+.demo-note{grid-column:1/-1;font-size:13px;color:var(--mute);text-align:center}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{margin:0;color:var(--ink)}
+.num{display:inline-block;font-weight:700;color:var(--signal);margin-bottom:6px}
+.dark{background:var(--ink);color:var(--sand)}
+.dark h2,.dark h3{color:var(--white)}
+.dark .card{background:#17293a;border-color:rgba(245,239,228,.12)}
+.dark .card p,.dark p{color:var(--sand)}
+.dark a{color:var(--signal-light)}
+/* table */
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);font-size:15.5px}
+.tbl th,.tbl td{padding:14px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.tbl thead th{background:var(--ink);color:var(--white);font-weight:600}
+.tbl td.us{background:#FFF7F2;font-weight:600}
+.tbl thead th.us{background:var(--signal)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.small{font-size:13.5px;color:var(--mute)}
+/* ladder */
+.ladder .card{display:flex;flex-direction:column;gap:6px}
+.price{font-size:30px;font-weight:700;letter-spacing:-.01em}
+.price small{font-size:15px;font-weight:500;color:var(--mute)}
+.ladder .best{border:2px solid var(--signal)}
+.pill{display:inline-block;font-size:12px;font-weight:600;color:var(--white);background:var(--signal);padding:3px 9px;border-radius:999px;align-self:flex-start}
+ul.ticks{margin:8px 0 0;padding-left:20px}
+ul.ticks li{margin:4px 0}
+.guarantee{border-left:4px solid var(--signal);padding-left:18px}
+.deadline{background:var(--signal);color:var(--white);border-radius:14px;padding:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.deadline .btn{background:var(--white);color:var(--signal)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 0}
+footer{padding:40px 0 60px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:860px){
+  .hero-grid,.grid3,.grid2{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .mock{max-width:420px}
+  .logo .ar{display:none}
+  header.top .btn{padding:10px 14px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#"><b>Native<i>/</i>Cut</b><span class="ar">بلهجة جمهورك</span></a>
+    <a class="btn" href="PILOT_CHECKOUT_URL">Book a $95 pilot</a>
+  </header>
+</div>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="tag-ar">بلهجة جمهورك</p>
+      <h1>Your best English ad, in native Saudi Arabic. 48 hours. $95.</h1>
+      <p class="sub">A native speaker <em>you</em> pick signs off every line before you spend a riyal. Then test it against your English control in Ads Manager.</p>
+      <a class="btn" href="PILOT_CHECKOUT_URL">Book a $95 pilot</a>
+      <a class="btn ghost" href="#how" style="margin-left:8px">How it works</a>
+      <p class="meta">Najdi · Hijazi · Emirati · Levantine &nbsp;·&nbsp; Meta, TikTok, Snapchat &nbsp;·&nbsp; Book by <b>22 January</b> to get your test result before Ramadan.</p>
+    </div>
+    <div class="mock" aria-label="Side-by-side demo: English control and Najdi Arabic version">
+      <div>
+        <div class="phone"><div class="screen"><span class="label">English control</span>
+          <div class="cap">Stop wasting money on serums that don't work.</div></div></div>
+      </div>
+      <div>
+        <div class="phone ar-side"><div class="screen"><span class="label">Najdi Arabic</span>
+          <div class="cap ar" lang="ar" dir="rtl">ليش تضيعين فلوسك على سيروم ما ينفع؟</div></div></div>
+        <p class="bt">Back-translation: “Why are you wasting your money on a serum that doesn't work?” — a question hooks harder than a command in this category.</p>
+      </div>
+      <p class="demo-note">Demo with placeholder visuals, not a client ad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. WHAT YOU GET -->
+<section id="how">
+  <div class="wrap">
+    <h2>What you get, 48 hours after you send the ad</h2>
+    <div class="grid3">
+      <div class="card"><span class="num">01</span><h3>Adapted, not translated</h3><p>A new script in your buyers' dialect, with the hook and call to action rewritten for the market, not word-for-word.</p></div>
+      <div class="card"><span class="num">02</span><h3>Dialect voiceover</h3><p>A Najdi, Hijazi, Emirati or Levantine voice matched to your original's age, gender and energy.</p></div>
+      <div class="card"><span class="num">03</span><h3>Right-to-left captions</h3><p>Animated Arabic captions inside TikTok, Reels and Snap safe zones, checked on a real phone.</p></div>
+      <div class="card"><span class="num">04</span><h3>English adaptation note</h3><p>Every line we changed, its back-translation, and why. You can judge it even if nobody on your team reads Arabic.</p></div>
+      <div class="card"><span class="num">05</span><h3>Native sign-off</h3><p>A named reviewer from that dialect signs off the script and the finished video.</p></div>
+      <div class="card"><span class="num">06</span><h3>Split-test plan</h3><p>How to run it against your English control on Meta or TikTok: equal spend, same audience, the minimum spend that makes the result real.</p></div>
+    </div>
+    <p class="small" style="margin-top:16px">Best for product, B-roll and voiceover-led ads. Talking-head ads: add AI lip-sync for $60, or we'll suggest a voiceover-plus-text version.</p>
+  </div>
+</section>
+
+<!-- 3. WHO CHECKS IT -->
+<section class="dark">
+  <div class="wrap">
+    <h2>Who checks it</h2>
+    <p style="max-width:60ch">Every ad passes two checks by a native speaker of the dialect you chose: the script before any voice is recorded, and the finished video on a phone with sound on. Or nominate your own native speaker. Nothing ships until it sounds like someone from that city wrote it.</p>
+    <div class="grid3" style="margin-top:18px">
+      <div class="card"><h3>[Reviewer first name]</h3><p>Riyadh · Najdi</p><p class="small">[One-line background, with their consent]</p></div>
+      <div class="card"><h3>[Reviewer first name]</h3><p>Dubai · Emirati</p><p class="small">[One-line background, with their consent]</p></div>
+      <div class="card"><h3>[Reviewer first name]</h3><p>Amman / Beirut · Levantine</p><p class="small">[One-line background, with their consent]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. THE TEST (wasted ad spend) -->
+<section>
+  <div class="wrap grid2" style="align-items:start">
+    <div>
+      <h2>The real cost isn't $95. It's the test spend. So we planned the test for you.</h2>
+      <p>Most localized ads fail quietly because they're tested badly. Every delivery comes with a one-page plan:</p>
+      <ul class="ticks">
+        <li>Same campaign, same audience, same placements as your English winner</li>
+        <li>Equal budget, at the same time, for 7 days</li>
+        <li>A minimum spend agreed at checkout, so the result is a signal, not noise</li>
+        <li>Read CPA and ROAS; screenshot day 7; reply to us</li>
+      </ul>
+    </div>
+    <div class="card guarantee">
+      <h3>The guarantee</h3>
+      <p><b>Before you spend:</b> we rewrite the Arabic until your native speaker (or our second reviewer) signs off. Same ad and concept, within 14 days.</p>
+      <p style="margin-top:10px"><b>After the test:</b> if it doesn't beat your English control on CPA or ROAS in the 7-day test at the agreed minimum spend, your $95 is credited in full and your 5-Ad Scaling Pack includes one extra replacement concept, free.</p>
+      <p class="small" style="margin-top:10px">Credit valid for 14 days after your test read-out. The guarantee covers our fee and future work, not media spend.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. COMPARISON -->
+<section>
+  <div class="wrap">
+    <h2>How it compares</h2>
+    <div class="scroll">
+    <table class="tbl">
+      <thead><tr><th></th><th class="us">Native Cut pilot</th><th>Self-serve AI dubbing tools</th><th>Freelance voiceover</th><th>Studio / agency</th></tr></thead>
+      <tbody>
+        <tr><td>Price</td><td class="us">$95 per ad</td><td>About $29–150 / month</td><td>About $5–400 per job</td><td>Quoted per project; Gulf voice talent alone is often AED 1,500+ per spot</td></tr>
+        <tr><td>Hook and CTA adapted for the market</td><td class="us">Yes, by a person</td><td>You do it</td><td>You do it</td><td>Usually yes</td></tr>
+        <tr><td>Native dialect reviewer</td><td class="us">Two checks, named</td><td>Not included</td><td>Voice only</td><td>Usually yes</td></tr>
+        <tr><td>Finished, captioned ad file</td><td class="us">Yes</td><td>Yes, you check it</td><td>Audio only; you edit</td><td>Yes</td></tr>
+        <tr><td>Turnaround</td><td class="us">48 hours</td><td>Minutes, plus your fixes</td><td>1 day to 2 weeks</td><td>Varies</td></tr>
+        <tr><td>Test plan and credit if it loses</td><td class="us">Yes</td><td>No</td><td>No</td><td>Rarely</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="small" style="margin-top:10px">Ranges come from public price pages and listings, checked November 2026. They vary by provider. Keep your HeyGen or ElevenLabs: run our version against yours and let CPA decide.</p>
+  </div>
+</section>
+
+<!-- 6. BEST FOR -->
+<section>
+  <div class="wrap">
+    <h2>Works best with</h2>
+    <div class="grid3">
+      <div class="card"><h3>Product & B-roll ads</h3><p>Hands, packshots, unboxing, lifestyle footage: the voice and captions carry the message.</p></div>
+      <div class="card"><h3>Voiceover-led ads</h3><p>Narrated demos and explainers. The natural fit.</p></div>
+      <div class="card"><h3>Talking heads: with lip-sync</h3><p>A face visibly speaking English reads as dubbed. Add AI lip-sync ($60), or ask us for a voiceover-plus-text cut.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PRICING LADDER -->
+<section id="pricing">
+  <div class="wrap">
+    <h2>When it works, scale it</h2>
+    <div class="grid2 ladder">
+      <div class="card"><span class="pill" style="background:var(--ink)">Two markets</span><h3>Dual-Market Retainer</h3><div class="price">$2,290<small> / month</small></div><p>8 ads a month in two dialects (Gulf + Levantine, or KSA + UAE). 16 assets, about $143 each.</p></div>
+      <div class="card best"><span class="pill">Most teams</span><h3>Growth Retainer</h3><div class="price">$1,290<small> / month</small></div><p>8 localized assets a month in one dialect: new ads or hook remixes. A reserved weekly slot before sale moments.</p></div>
+      <div class="card"><h3>5-Ad Scaling Pack</h3><div class="price">$850</div><p>Your $95 pilot is credited. If your pilot lost its test, the pack includes one extra replacement concept, free.</p><a href="PACK_CHECKOUT_URL">Buy the pack →</a></div>
+      <div class="card"><h3>Native Arabic Ad Pilot</h3><div class="price">$95</div><p>One ad, 48 hours, native sign-off, test plan.</p><a class="btn" href="PILOT_CHECKOUT_URL" style="align-self:flex-start;margin-top:6px">Book a $95 pilot</a></div>
+    </div>
+    <p class="small" style="margin-top:14px">Add-ons: second dialect on any ad $110 · AI lip-sync $60 (talking heads) · 24-hour rush +$60 per ad (limited slots each week). Prices in USD. Taxes, if any, are shown at checkout.</p>
+  </div>
+</section>
+
+<!-- 8. DEADLINE (true dates) -->
+<section>
+  <div class="wrap">
+    <div class="deadline">
+      <div>
+        <h2 style="margin:0 0 6px;color:var(--white)">Book by 22 January to get your result before Ramadan.</h2>
+        <p style="margin:0">Ramadan is expected to begin around 8 February 2027. Delivery takes 48 hours and the test takes 7 days. <b>Founding clients:</b> the first 10 retainer clients, until 31 January, get one extra asset a month for their first 3 months, in exchange for a short case study.</p>
+      </div>
+      <a class="btn" href="PILOT_CHECKOUT_URL">Book a $95 pilot</a>
+    </div>
+    <p class="small" style="margin-top:10px">We take a limited number of pilots each week because a person reviews every ad.</p>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section>
+  <div class="wrap" style="max-width:820px">
+    <h2>Questions</h2>
+    <details><summary>Is this AI?</summary><p>We use AI tools for drafts and the voice. A person writes the adaptation, and a native speaker of your dialect signs off the script and the finished video. That human part is what the guarantee rests on.</p></details>
+    <details><summary>Nobody on my team speaks Arabic. How do I know it's right?</summary><p>Our second, independent reviewer signs off, and you get an English adaptation note with a back-translation of every line and the reason for each change. You can also nominate any native speaker you trust.</p></details>
+    <details><summary>We already use HeyGen or ElevenLabs.</summary><p>Keep them. Run one ad through us for $95 and test it next to your own Arabic version. If ours doesn't win, you've lost $95 and learned something; if it does, you know what the adaptation is worth.</p></details>
+    <details><summary>My English ads already work in the Gulf. Why bother?</summary><p>That's exactly why. Your winner is the ad worth testing in Arabic. One ad, 7 days, and you'll know instead of guess.</p></details>
+    <details><summary>Which dialect should I choose?</summary><p>Where your buyers are: Riyadh and central Saudi → Najdi; Jeddah and western Saudi → Hijazi; UAE → Emirati; Levant, or broad lifestyle audiences → Levantine. Not sure? Tell us your top cities and we'll recommend one.</p></details>
+    <details><summary>What do you need from me?</summary><p>The ad file or a link, your offer details (price, delivery, returns), your audience, and the dialect. It takes about 5 minutes at checkout.</p></details>
+    <details><summary>Who owns the Arabic version?</summary><p>You do, once it's paid for. We'll only show it publicly with your written permission.</p></details>
+    <details><summary>What isn't covered by the guarantee?</summary><p>Media spend, tests below the agreed minimum spend or not run as in the test plan, and new concepts outside the original ad. The guarantee covers our fee and the replacement work.</p></details>
+    <details><summary>How do I pay? Is VAT included?</summary><p>By card at checkout. Prices are in USD; any applicable tax is shown before you pay.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b style="color:var(--ink)">Native<span style="color:var(--signal)">/</span>Cut</b> · <span class="ar">بلهجة جمهورك</span></p>
+    <p>hello@nativecut.studio · [Business name and address] · <a href="#">Terms</a> · <a href="#">Privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>
