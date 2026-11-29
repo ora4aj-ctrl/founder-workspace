@@ -93,3 +93,7 @@ The best defence is speed in one niche, for example Saudi D2C beauty or fashion 
 - Does HeyGen, Lahjty or CAMB.AI output already pass a native Gulf speaker on a real ad? → run it yourself before `/founder-consumer`.
 - Will D2C brands pay roughly $400–2,000 per pack (the human anchor) or expect under $150/mo (the AI anchor)? → `/founder-consumer`, then `/founder-pricing`.
 - What does a native reviewer cost per ad, and does a redo guarantee still leave margin? → `/founder-cfo`.
+
+## Addendum (2026-11-29, found during `/founder-brand`)
+
+- **[Sadara Studio](https://clutch.co/profile/sadara-studio)**, Riyadh and Jeddah. Directory listings describe it as an "AI video and ad production studio" (commercials, animation, product films). Founded 2026, $150–250/hour per [TechBehemoths](https://techbehemoths.com/company/sadara-studio), and no client reviews yet on Sortlist. It makes **new** AI ads rather than localizing existing English winners, so it isn't a direct match for the pilot. But it's a local, AI-branded studio buyers may compare against. It's another reason the brand avoids "AI" up front.
