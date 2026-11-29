@@ -11,9 +11,9 @@
   "cash_per_ad": {
     "llm_api": 0.25,
     "voice_credits": 0.85,
-    "native_reviewer": 15.0
+    "native_reviewer": 15.75
   },
-  "cash_per_rewrite_reviewer": 5.0,
+  "cash_per_rewrite_reviewer": 5.25,
   "card_fee_pct": 0.049,
   "card_fee_fixed": 0.27,
   "rewrite_rounds_avg": 1.0,

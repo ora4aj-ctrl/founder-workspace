@@ -8,12 +8,12 @@
       "cost": 63.48
     },
     {
-      "label": "Native reviewer, 8 assets x $15 (ESTIMATE)",
-      "cost": 120
+      "label": "Native reviewer, 8 assets x $15.75 ($15 + Upwork 5% fee)",
+      "cost": 126.0
     },
     {
-      "label": "Reviewer on rewrite rounds, 8 x $5 (ESTIMATE)",
-      "cost": 40
+      "label": "Reviewer on rewrite rounds, 8 x $5.25 (incl. Upwork 5%)",
+      "cost": 42.0
     },
     {
       "label": "AI voice credits, 8 x $0.85",
@@ -54,6 +54,10 @@
     {
       "label": "Business licence / permit (UNKNOWN - set by founder)",
       "cost": 0
+    },
+    {
+      "label": "Reviewer recruiting: ~9 paid 10-min tests x $10 + 3 Upwork contract fees (ESTIMATE)",
+      "cost": 135
     }
   ],
   "days_per_month": 1,

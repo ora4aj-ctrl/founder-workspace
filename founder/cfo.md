@@ -11,6 +11,8 @@ python3 founder/cfo_funnel.py founder/cfo-inputs.json
 
 ## The CFO's note
 
+> **Update from `/founder-ops` (2026-11-29):** reviewer cost now includes Upwork's 5% client fee ($15.75 per ad, $5.25 per rewrite), and reviewer recruiting (~$135) is in startup. Re-run result: retainer contribution **$570 (44%)**, year-1 profit **$29,391**, cash needed **$392**, break-even pilot → pack **2.6%**. The tables below are from before this update. If the ops SOP's time targets are measured (1.5 h per pilot, about 1 h per pack or retainer ad), the retainer margin is **62%** and solo capacity is about 16 retainers (≈$17K/month owner earnings). See ops.md §2.
+
 - **Cost of one ad:** $16.10 cash (reviewer $15, voice $0.85, LLM $0.25). Your 1.5–2 hours is the real cost. Fully loaded, with one rewrite round: **$96 for a pilot ad, $81 for a pack or retainer ad**.
 - **The margin:**
   - The **$1,290 retainer** (8 assets, remixes counted) leaves **$578 (45%)** after paying you $30/hour, and **$1,058 in owner earnings for 16 hours of work (≈$66/hour)**.

@@ -1,4 +1,4 @@
-# Brand: replacing "ClipForge AI"
+# Brand: Native Cut (replacing "ClipForge AI")
 
 Brief: [marketing.md](marketing.md) positioning #1. For performance marketers selling into Saudi Arabia and the UAE who already have English winners: a native-reviewed Gulf version of their best ad in 48 hours for $95, tested against their English control.
 
@@ -34,20 +34,20 @@ Why rename: "ClipForge AI" reads like one more AI tool. In the v2 panel one buye
 
 | Option | Tagline | Domain patterns to check |
 |---|---|---|
-| **Wasla Studio** (recommended) | *Your winning ad, in their dialect.* | wasla.studio · waslastudio.com · getwasla.com · wasla.ae* |
-| **Native Cut** | *Same winner. Native Arabic.* | nativecut.studio · nativecut.co · nativecutstudio.com · nativecut.ae* |
+| **Native Cut** (**chosen, 2026-11-29**) | *Your winning ad, in their dialect.* (alt: *Same winner. Native Arabic.*) | **nativecut.studio · nativecut.co** (primary) · nativecutstudio.com · nativecut.ae* |
+| Wasla Studio (dropped) | *Your winning ad, in their dialect.* | waslastudio.com and getwasla.com are already active businesses in Saudi Arabia/MENA (founder's check) |
 | **Cedar & Dune** | *Gulf and Levant, natively.* | cedaranddune.com · cedardune.studio · cedaranddune.ae* |
 | **Second Hook** | *Arabic hooks for ads that already win.* | secondhook.studio · secondhook.co · secondhookarabic.com |
 | Dhad Studio (only if the conflict clears) | *Arabic, the way your buyers speak it.* | dhad.studio · dhadstudio.com |
 
 \* **.ae** and **.sa** have registrant eligibility rules (local presence or trademark). Check them with the registry or an accredited registrar before you plan around either.
 
-**Recommendation: Wasla Studio, with Native Cut as the backup.**
-- **Wasla** sounds Gulf-native without claiming to be a big agency. It's 2 syllables, works as a bilingual wordmark (Wasla | وصلة), and gives a clean one-letter icon (و). It also carries the promise: the ad finally *connects*.
-- **Native Cut** is the better choice if you want instant clarity for English-speaking media buyers in cold DMs. That's the only audience it serves better.
-- **Have your Najdi, Emirati and Levantine reviewers each confirm** that "وصلة" carries no unwanted slang meaning in their dialect before you register it.
+**Decision (2026-11-29): Native Cut is the primary brand.** Wasla Studio was dropped because waslastudio.com and getwasla.com are already active businesses in Saudi Arabia/MENA (the founder's check).
+- **Why it works:** your first buyers are English-speaking media buyers and agency leads, and "Native Cut" tells them what they get in two words: a *native-language cut* of their ad. It's also ad jargon ("cut") rather than tech jargon, so there's no "AI".
+- **Arabic side:** don't transliterate the name (نيتف كت reads awkwardly). Pair the English wordmark with an Arabic line instead: **بلهجة جمهورك** ("in your audience's dialect"). Have the Najdi, Emirati and Levantine reviewers confirm the wording sounds natural in all three dialects.
+- **Still to check:** nativecut.studio and nativecut.co registration (blocked from this session), handles, and UAE, KSA and WIPO marks in Classes 35 and 41.
 
-### Checks you need to run (shortlist: Wasla Studio, Native Cut, Cedar & Dune)
+### Checks you need to run (primary: Native Cut; backups: Cedar & Dune, Second Hook)
 
 | Check | Where | What to look for |
 |---|---|---|
@@ -55,7 +55,7 @@ Why rename: "ClipForge AI" reads like one more AI tool. In the v2 panel one buye
 | **Saudi trademark** | Saudi Authority for Intellectual Property (SAIP): [saip.gov.sa](https://www.saip.gov.sa) | Same classes, Latin and Arabic spellings |
 | **International** | WIPO Global Brand Database: [branddb.wipo.int](https://branddb.wipo.int) | Same classes, across all offices |
 | **Domains** | Any registrar's search, e.g. [Cloudflare Registrar](https://www.cloudflare.com/products/registrar/), [Namecheap](https://www.namecheap.com) | Every pattern in the table above. Buy the .studio and the .com together if both are free |
-| **Handles** | Instagram, TikTok, X, YouTube, LinkedIn page | `@waslastudio` · `@wasla.studio` · `@wasla_ads` |
+| **Handles** | Instagram, TikTok, X, YouTube, LinkedIn page | `@nativecut` · `@nativecut.studio` · `@nativecutarabic` |
 | **Confusion** | competitors.md + Sadara Studio + Lahjty | No overlap in name, colours or look |
 
 ---
@@ -80,7 +80,7 @@ Why rename: "ClipForge AI" reads like one more AI tool. In the v2 panel one buye
 
 **Before and after** (a line from `pitch.md`):
 - *Before:* "ClipForge AI turns your best-performing English short-form video ad into a native Gulf (Saudi/Emirati) or Levantine Arabic version for Meta, TikTok and Snapchat."
-- *After:* "**Wasla rebuilds your best English ad in Najdi, Emirati or Levantine Arabic. A native speaker signs off every line. It's back in 48 hours, ready to test against your English version.**"
+- *After:* "**Native Cut rebuilds your best English ad in Najdi, Emirati or Levantine Arabic. A native speaker signs off every line. It's back in 48 hours, ready to test against your English version.**"
 
 **Words we use:** rebuild, adapt, sign off, dialect (named), test, your English control, read-out.
 **Words we avoid:** AI-powered, revolutionary, seamless, translate (we *adapt*), MENA (name the country), guaranteed results.
@@ -127,9 +127,9 @@ Why rename: "ClipForge AI" reads like one more AI tool. In the v2 panel one buye
   - Use Arabic punctuation (، ؟) inside Arabic text.
 
 ### Logo brief
-- **Must say:** a studio that connects an ad to its audience, in two languages.
-- **Form:** a bilingual wordmark, **Wasla | وصلة**, the Arabic set in Noto Kufi or a custom drawing, with a small Signal-colour link mark between the two words.
-- **Monogram:** **و** in Ink on Sand (and the reverse). It must read at **32 px** (favicon, LinkedIn avatar, Loom watermark).
+- **Must say:** a studio that re-cuts a winning ad for a native audience, in two languages.
+- **Form:** the wordmark **Native Cut** in IBM Plex Sans SemiBold, with the Arabic line **بلهجة جمهورك** set in Noto Kufi Arabic beneath or beside it. A small Signal-colour cut mark (a short diagonal slash) sits between "Native" and "Cut".
+- **Monogram:** **NC** with the Signal slash, in Ink on Sand (and the reverse). It must read at **32 px** (favicon, LinkedIn avatar, Loom watermark).
 - **Avoid:** AI sparkles, play-button triangles, speech bubbles, waveforms, palms, dunes, falcons, crescents.
 - If you have an image-generation tool, I can draft concepts. Treat them as **concepts for a designer**, not a finished logo.
 
