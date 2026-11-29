@@ -30,12 +30,15 @@ None of the usual tools is a clean yes for a Lebanon-based seller:
 - **Lemon Squeezy:** a merchant of record for **digital goods**. A done-for-you service is a grey area, and their page says to ask support first ([prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products)).
 - **Stripe:** I couldn't confirm Lebanon support. Stripe Atlas forms a US company (cost and eligibility to confirm on Stripe's site).
 
-| Order | Option | Do this | Cost |
+**Updated (founder's choice, 2026-11-29): Day-1 checkout options, in order**
+
+| Order | Option | How it works | Cost / caveats |
 |---|---|---|---|
-| 1 | **Payoneer** (if you already have a working account) | Mon 30 Nov: send yourself a $1 card "request a payment" from a friend abroad; withdraw it | Up to 3.99% on cards, plus withdrawal fees |
-| 2 | **Lemon Squeezy** | Mon 30 Nov: email support describing it exactly: "a fixed-price, digitally delivered video file (a localized ad), $95". Only use it if they approve **in writing** | Their published fee (check) |
-| 3 | **A freelance marketplace as the payment rail** | The client hires you on a platform they already use (e.g. Upwork) for the $95 pilot | 0–15% freelancer fee, client pays 5% + contract fee. Only for clients you **didn't** meet on that platform; check its terms |
-| 4 | **US LLC + Stripe** (Atlas or similar) | **Only if 1–3 fail by Fri 4 Dec**, or after 10 paid pilots | One-off setup plus yearly costs, outside the $42/month plan |
+| **1** | **Upwork Direct Contracts** | You send the client a Direct Contract (fixed price $95). The client pays by card through Upwork, with no US or UAE entity needed. Use it for clients you found yourself, not on Upwork | **Client pays** about a 5% marketplace fee plus a one-time contract initiation fee ([Upwork](https://support.upwork.com/hc/en-us/articles/360025040794), [pricing](https://www.upwork.com/pricing)). A **monthly Direct Contracts fee** may apply; a promo waives the first 3 months on eligible contracts ([promo](https://support.upwork.com/hc/en-us/articles/49398129168147-Any-Hire-and-Direct-Contracts-promo-0-contract-fee-for-eligible-new-contracts)). **Your side:** no freelancer fee with Freelancer Plus, otherwise a fee may apply. Fixed-price funds clear after a security hold of about 4–5 days. **Upwork's pages contradict each other on payment protection and dispute help for Direct Contracts.** Confirm both, plus the withdrawal options to Lebanon, before 4 Dec |
+| 2 | **Lemon Squeezy** | Card checkout link on the landing page | **Only with written approval** from support for a fixed-price, digitally delivered video file ([prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products)) |
+| 3 | **Whish Money** | Payment link (SMS or WhatsApp), or the client sends through a partner such as Remitly | Built for remittances; card funding and payment links exist ([Whish](https://www.whish.money/send-receive), [Remitly](https://www.remitly.com/us/en/lebanon)). **No evidence it handles B2B invoicing from foreign companies.** Best for individual founders paying a small amount; confirm with Whish |
+| 4 | **Fresh-USD wire** to your Lebanese bank account | SWIFT transfer against your invoice | Slow (days), the client's bank charges fees, and some finance teams won't pay a Lebanese account. Use it for packs and retainers with established clients |
+| → | **US LLC + Stripe** | **After 10 paid pilots** (Gate G3) | One-off setup plus yearly costs, outside the $47/month plan |
 
 **Rules:**
 - Prices stay in **USD**.
@@ -213,3 +216,41 @@ The confirmation email goes out automatically ★ (brand.md §4). T0 starts at p
 - **1–7 Feb:** deliver Ramadan packs and retainers only. No new pilots, so the 48 h promise holds.
 
 Next: `/founder-plan` compiles everything into the business plan with a verdict.
+
+---
+
+## 9. Decision gates
+
+| Gate | Date | Go if… | If not |
+|---|---|---|---|
+| **G0: Payments** | Fri 4 Dec | A real $1–95 test payment has cleared and been withdrawn through **Upwork Direct Contracts** (or Lemon Squeezy with written approval) | Use the fresh-USD wire and Whish for the first pilots; start the US LLC now, not after 10 pilots |
+| **G1: Ready to sell** | Mon 7 Dec | 3 reviewers hired (answer keys validated); CapCut right-to-left test passed or fallback chosen; 1 demo ad through the full SOP | Push the public launch by 1 week (14 → 21 Dec); keep doing teardowns |
+| **G2: Real demand** | Wed 30 Dec | ≥ 5 paid pilots from ≤ 150 personalized DMs | < 3: back to `/founder-offer` (the $75 pilot or a free voiced hook) before more outreach |
+| **G3: Revenue validated** | Fri 22 Jan | ≥ 10 paid pilots and 100% on-time delivery | 6–9: keep the current payment setup and try new hooks and segments. < 6: rethink the segment (agencies first?) |
+| **G4: Upsell works** | Sun 31 Jan | ≥ 2 packs or 1 retainer; pilot → pack ≥ 15% of read-outs | 0 packs from 6+ read-outs: quality review with reviewers; no new outreach until it's fixed |
+| **G5: Editor** | Rolling | Forecast production > 110 h/month, or retainer #6 with measured time > 1.25 h/ad | Stay solo; keep cutting minutes per stage |
+| **G6: Price and entity** | Fri 26 Feb | ≥ 3 retainers or ≥ 6 packs, and measured hours logged | Hold prices; keep the current payment setup |
+
+**On a G3 pass:** form the **US LLC + Stripe** (or a UAE entity, with an accountant's advice) and move checkout off Upwork for new clients. **On a G6 pass:** test the $1,490 retainer (pricing.md §5).
+
+---
+
+## 10. 90-day roadmap: Mon 30 Nov 2026 – Sun 28 Feb 2027
+
+Weekly rhythm once outreach starts: **Mon–Thu**, log 20 brands, record 8–10 teardowns and send 10–15 DMs (08:00–10:00 Beirut). **Mon**, the numbers review (§8). **Fri–Sat**, production catch-up and content.
+
+| Week | Dates | Focus | Must-ship by the end of the week |
+|---|---|---|---|
+| **W1** | 30 Nov – 6 Dec | **Rails and people** | Payment test (G0, 4 Dec); domains, handles and trademark searches; reviewer job posts; answer keys validated; CapCut right-to-left test; first 20 prospects; 10 teardowns; first DMs |
+| **W2** | 7 – 13 Dec | **Build and soft open** | Reviewers hired (G1, 7 Dec); voice library approved; 2 demo ads; all templates; landing page live (10 Dec, pre-publish checklist); Terms and Privacy; 1–2 soft-open pilots at full price, timed |
+| **W3** | 14 – 20 Dec | **Public launch (Mon 14 Dec)** | Run sheet (§5); 60+ DMs; 5 published-address emails; first paid pilots delivered within 48 h; split-test guide sent with each one |
+| **W4** | 21 – 27 Dec | **Week-1 review and first read-outs** | Day-7 review (21 Dec); swap weak DM versions; first 7-day read-outs, pack offers with the 14-day credit; case-study asks to winners |
+| **W5** | 28 Dec – 3 Jan | **Gate G2** | Day-14 review (28 Dec); **≥ 5 paid pilots by 30 Dec**; a quieter New Year week, so spend it on teardowns and the correction log |
+| **W6** | 4 – 10 Jan | **Ramadan push starts** | "Book by 22 Jan" message in every DM; agency outreach (positioning #3); first pack deliveries |
+| **W7** | 11 – 17 Jan | **Day-30 review** | Day-30 review (13 Jan): measured minutes → update `cfo-inputs.json`, re-run `/founder-cfo`; post "1 week left for a pre-Ramadan result" (14 Jan) |
+| **W8** | 18 – 24 Jan | **Last pre-Ramadan pilots (G3)** | **Last pilot booking Fri 22 Jan**; ≥ 10 paid pilots; then switch outreach to pack and retainer follow-ups; on a G3 pass, start the US LLC + Stripe |
+| **W9** | 25 – 31 Jan | **Founding offer closes (G4)** | Retainer offers to every winner; **founding offer closes Sun 31 Jan**; count packs and retainers |
+| **W10** | 1 – 7 Feb | **Ramadan delivery** | Deliver Ramadan packs and retainers only; no new pilots; backup reviewers on call; editor on standby if G5 is hit |
+| **W11** | 8 – 14 Feb | **Ramadan begins (~8 Feb)** | Light, respectful outreach only. Collect read-outs, write the first 2–3 case studies (with written permission) |
+| **W12** | 15 – 21 Feb | **Case studies and Eid** | Publish permitted case studies on the landing page (real numbers only); pitch **Eid al-Fitr** creative (Eid expected ~9–10 Mar) to existing clients and new prospects |
+| **W13** | 22 – 28 Feb | **Q1 scaling decision (G6)** | Entity live if G3 passed; editor decision (G5); $1,490 retainer test if G6 passed; next-quarter plan with `/founder-plan` re-run on real numbers |
